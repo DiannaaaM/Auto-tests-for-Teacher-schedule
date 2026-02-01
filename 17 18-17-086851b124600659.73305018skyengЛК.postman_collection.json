@@ -1,0 +1,1523 @@
+{
+	"info": {
+		"_postman_id": "d77359de-4b44-4948-aff4-913a218cd56c",
+		"name": "Skyeng ЛК",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "39597276",
+		"_collection_link": "https://winter-water-533473.postman.co/workspace/Personal-Workspace~1ec1f8ef-19e0-438a-94b8-1faca98bb62b/collection/39597276-d77359de-4b44-4948-aff4-913a218cd56c?action=share&source=collection_link&creator=39597276"
+	},
+	"item": [
+		{
+			"name": "Позитивные тесты",
+			"item": [
+				{
+					"name": "Создание личного события",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									"var token = \"global_token=YWVzLTEyOC1jYmM%3D.Egp4T8zwdEQ9qz19sZ1i9A%3D%3D.sHDWh2xlqHkDdYzleWNpZ3s3BI77cql6jiA6s34lhEY%3D; session_global=6e1h08cn1os3afsko1keq8f84n; _ym_uid=174893401165460905; _ym_d=1748934011; _ga=GA1.1.485864524.1748934014; _ym_isad=2; amplitude_id_ef9dd375ed875487462b31c2bbac3d1fskyeng.ru=eyJkZXZpY2VJZCI6ImYwMzEwNmQ2LTRlYWUtNGU2ZS05YTVjLTU4N2M0YzExMGFiYlIiLCJ1c2VySWQiOiIxNDU5NjkzMyIsIm9wdE91dCI6ZmFsc2UsInNlc3Npb25JZCI6MTc0OTAyMDU0MTkxNCwibGFzdEV2ZW50VGltZSI6MTc0OTAyMDU0MTkxNCwiZXZlbnRJZCI6MCwiaWRlbnRpZnlJZCI6MCwic2VxdWVuY2VOdW1iZXIiOjB9; token_global=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJ1c2VySWQiOjE0NTk2OTMzLCJpZGVudGl0eSI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsImlkZW50aXR5TG9naW4iOm51bGwsImlkZW50aXR5RW1haWwiOiJ0ZXN0LnRzdDMxN0Bza3llbmcucnUiLCJpZGVudGl0eVBob25lIjoiKzc5OTk1NTUzMzEwIiwibmFtZSI6Ilx1MDQxOFx1MDQzM1x1MDQzZVx1MDQ0MFx1MDQ0YyIsInN1cm5hbWUiOiJcdTA0MTJcdTA0MzhcdTA0NDBcdTA0NDdcdTA0MzhcdTA0M2EiLCJlbWFpbCI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsInVpTGFuZ3VhZ2UiOiJydSIsImxvY2FsZSI6InJ1Iiwic2VydmljZUxvY2FsZSI6bnVsbCwidWFzIjozMCwiand0VHlwZSI6MSwianRpIjoiMmFwNVBZZlA0aEo1OWV5a0tNMjY4V0NhZGJlS1d3ZW0iLCJicmFuZCI6bnVsbCwiZXhwIjoxNzQ5MTA2OTQyLCJhdmF0YXJVcmwiOiJodHRwczpcL1wvY2RuLWF1dGgtYXZhdGFycy5za3llbmcucnVcL3NreWNvbnZlcnRcL3Vuc2FmZVwvMjAweDIwMFwvZmlsdGVyczpzaGFycGVuKDAuOCwwLjAxLHRydWUpOnNhdHVyYXRpb24oMS40KTpxdWFsaXR5KDc1KVwvaHR0cHM6XC9cL2Nkbi1hdXRoLWF2YXRhcnMuc2t5ZW5nLnJ1XC8xNDU5NjkzM1wvOThmNmJlYjUtZjA3Yi00MWViLThiYzItNDU3MTQwYTc0ODgzIiwiYmlydGhkYXkiOiIxOTcwLTEyLTMxIiwiYUlzU3Ryb25nIjp0cnVlLCJhVHlwZSI6IlVTRVJOQU1FX1BBU1NXT1JEIiwiYVRpbWUiOjE3NDg5MzQwMDMsInJvbGVzIjpbIlJPTEVfVEVBQ0hFUl9DQU5ESURBVEUiLCJST0xFX1RFQUNIRVJfQ0FORElEQVRFX0JBU0VfQUNDRVNTIiwiUk9MRV9UUk1fVVBMT0FEX0ZJTEUiLCJST0xFX1RUQ19VU0FHRSIsIlJPTEVfVklNQk9YX1RFQUNIRVJfVVNBR0UiLCJST0xFX1RFQUNIRVIiLCJST0xFX0NSTTJfVEVBQ0hFUl9BQ0NFU1MiLCJST0xFX1RFQUNIRVJTX0NBQklORVRfQkFTRV9BQ0NFU1MiLCJST0xFX01BVEhfVEVBQ0hFUiIsIlJPTEVfTUFUSF9DT05URU5UX1RIRU1FX1ZJRVciXX0.VoLaDtyorvN73kE62b3cRjiRE4T4ol8LQp9mkAw9HtCKdJgiiv4yQ9p9frQkcvs5xA27uzCWRxUqRbNVS9oqFpTLNoPq5hSA_B3CDNReuI-06NZkoaGNX3I__VjOdfxRJOsLCexh0fgjGgWsh40jdbrBRzoIZ3FfRgoA27fQY6uXWdfaAs_Aq59aCOybfQcXHg1fynUZsEZuuiod78WsGXOPm-db5gRROFNXSA6ZwGpsVeo_GD3zRoQkO9-FSHqxCs7CQu6JIGrqK325GUJebe8csbKrylcHNM9I5BLzv5FoU2YQ_aZLDQyWYN6BO6BL3hyjOcjSg3HdPVH1dCVlyAxaIR7YdGN4qEr-7n3HpjzTFVhf6WOj4rI34K3hMx3Gf_eze7OqFg6qFvzbuSxsjUwxFtq99-zQSLQD6G7HA4djzUM4mhHS5f2wqw-aBNqueBkFSbjHvPD3Yh3btiPzVyAzMF-xH80QDfJiib46uPoMhfnSKpgnxnOYOiflQjhRzSc81AZ8MNmlk_XzbxfJIuZy6YLBCYGQKzFxmBprOHEijP-q0zLaUnzpM3_uua43X7h1wY9UEpOZq3TLrhslW8qzVqfe8WB_HIqt9kWkbPJy9VnP0ur-99a9Uj5Aa30DP2PbDphafPg31IQsLSvvCjB-BFGdn8i5kKZgYkJUdaU; session_teachers_cabinet=gct1qgbd57a93pf0ruv21bu6m1; _ga_SR964WVJCV=GS2.1.s1749019947$o3$g1$t1749022453$j60$l0$h0\";\r",
+									"pm.request.headers.add({ key: \"Cookie\", value: token });\r",
+									"\r",
+									"var contentType = \"application/json\";\r",
+									"pm.request.headers.add({ key: \"Content-Type\", value: contentType });\r",
+									"\r",
+									"var body = {\r",
+									"    \"backgroundColor\":\"#FFF7C7\",\r",
+									"    \"color\":\"#FAC641\",\r",
+									"    \"description\":\"по английскому\",\r",
+									"    \"title\":\"тестовый урок\",\r",
+									"    \"startAt\":\"2025-06-06T16:20:00+03:00\",\r",
+									"    \"endAt\":\"2025-06-06T23:40:00+03:00\"\r",
+									"};\r",
+									"pm.request.body.update({ mode: 'raw', raw: JSON.stringify(body), contentType: contentType });\r",
+									"\r",
+									"\r",
+									"\r",
+									"\r",
+									""
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"let responseJson = pm.response.json();\r",
+									"let responseId = responseJson.data.payload.id; \r",
+									"pm.globals.set(\"id\", responseId);\r",
+									"\r",
+									"let responseStartAt = responseJson.data.startAt; \r",
+									"pm.globals.set(\"startAt\", responseStartAt); \r",
+									"\r",
+									"pm.test(\"Response status code is 200\", function () {\r",
+									"    pm.expect(pm.response.code).to.equal(200);\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"Response time is less than 200ms\", function () {\r",
+									"    pm.expect(pm.response.responseTime).to.be.below(200);\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"Response contains required fields in the data object\", function () {\r",
+									"    const responseData = responseJson;\r",
+									"    \r",
+									"    pm.expect(responseData).to.be.an('object');\r",
+									"    pm.expect(responseData.data).to.exist;\r",
+									"    \r",
+									"    const requiredFields = ['eventId', 'startAt', 'durationSeconds', 'type', 'payload'];\r",
+									"    requiredFields.forEach(field => {\r",
+									"        pm.expect(responseData.data).to.have.property(field);\r",
+									"    });\r",
+									"    \r",
+									"    pm.expect(responseData.data.payload).to.exist;\r",
+									"    const payloadFields = ['id', 'createdAt', 'updatedAt', 'participants', 'stk', 'status', 'parentId', 'eventRegularId', 'deletedAt', 'payload'];\r",
+									"    payloadFields.forEach(field => {\r",
+									"        pm.expect(responseData.data.payload).to.have.property(field);\r",
+									"    });\r",
+									"    \r",
+									"    pm.expect(responseData.data.payload.participants).to.be.an('array');\r",
+									"    pm.expect(responseData.data.payload.participants).to.have.lengthOf.at.least(1);\r",
+									"    const participantFields = ['isPresenceConfirmed', 'wasPresent', 'role', 'educationServiceId', 'isPresenceMandatory', 'class', 'id'];\r",
+									"    responseData.data.payload.participants.forEach(participant => {\r",
+									"        participantFields.forEach(field => {\r",
+									"            pm.expect(participant).to.have.property(field);\r",
+									"        });\r",
+									"    });\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"Validate the structure of the participants array\", function () {\r",
+									"    const responseData = responseJson;\r",
+									"    \r",
+									"    pm.expect(responseData).to.be.an('object');\r",
+									"    pm.expect(responseData.data).to.have.property('payload').that.is.an('object');\r",
+									"    pm.expect(responseData.data.payload).to.have.property('participants').that.is.an('array');\r",
+									"\r",
+									"    responseData.data.payload.participants.forEach(function(participant) {\r",
+									"        pm.expect(participant).to.be.an('object');\r",
+									"        pm.expect(participant).to.have.all.keys('isPresenceConfirmed', 'wasPresent', 'role', 'educationServiceId', 'isPresenceMandatory', 'class', 'id');\r",
+									"        pm.expect(participant.isPresenceMandatory).to.be.a('boolean');\r",
+									"        pm.expect(participant.role).to.be.a('string');\r",
+									"        pm.expect(participant.class).to.be.a('string').that.is.not.empty;\r",
+									"        pm.expect(participant.id).to.be.a('number');\r",
+									"    });\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"StartAt is in a valid date-time format\", function () {\r",
+									"    const responseData = responseJson;\r",
+									"    \r",
+									"    pm.expect(responseData).to.be.an('object');\r",
+									"    pm.expect(responseData.data).to.exist;\r",
+									"    \r",
+									"    const startAt = responseData.data.startAt;\r",
+									"    pm.expect(startAt).to.match(/^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}.\\d{3}Z$/, \"StartAt should be in ISO 8601 format\");\r",
+									"});\r",
+									""
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api-teachers.skyeng.ru/v2/schedule/createPersonal",
+							"protocol": "https",
+							"host": [
+								"api-teachers",
+								"skyeng",
+								"ru"
+							],
+							"path": [
+								"v2",
+								"schedule",
+								"createPersonal"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Удаление личного события",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									"var token = \"global_id=YWVzLTEyOC1jYmM%3D.Egp4T8zwdEQ9qz19sZ1i9A%3D%3D.sHDWh2xlqHkDdYzleWNpZ3s3BI77cql6jiA6s34lhEY%3D; session_global=6e1h08cn1os3afsko1keq8f84n; _ym_uid=174893401165460905; _ym_d=1748934011; _ga=GA1.1.485864524.1748934014; _ym_isad=2; amplitude_id_ef9dd375ed875487462b31c2bbac3d1fskyeng.ru=eyJkZXZpY2VJZCI6ImYwMzEwNmQ2LTRlYWUtNGU2ZS05YTVjLTU4N2M0YzExMGFiYlIiLCJ1c2VySWQiOiIxNDU5NjkzMyIsIm9wdE91dCI6ZmFsc2UsInNlc3Npb25JZCI6MTc0OTAyMDU0MTkxNCwibGFzdEV2ZW50VGltZSI6MTc0OTAyMDU0MTkxNCwiZXZlbnRJZCI6MCwiaWRlbnRpZnlJZCI6MCwic2VxdWVuY2VOdW1iZXIiOjB9; token_global=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJ1c2VySWQiOjE0NTk2OTMzLCJpZGVudGl0eSI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsImlkZW50aXR5TG9naW4iOm51bGwsImlkZW50aXR5RW1haWwiOiJ0ZXN0LnRzdDMxN0Bza3llbmcucnUiLCJpZGVudGl0eVBob25lIjoiKzc5OTk1NTUzMzEwIiwibmFtZSI6Ilx1MDQxOFx1MDQzM1x1MDQzZVx1MDQ0MFx1MDQ0YyIsInN1cm5hbWUiOiJcdTA0MTJcdTA0MzhcdTA0NDBcdTA0NDdcdTA0MzhcdTA0M2EiLCJlbWFpbCI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsInVpTGFuZ3VhZ2UiOiJydSIsImxvY2FsZSI6InJ1Iiwic2VydmljZUxvY2FsZSI6bnVsbCwidWFzIjozMCwiand0VHlwZSI6MSwianRpIjoiMmFwNVBZZlA0aEo1OWV5a0tNMjY4V0NhZGJlS1d3ZW0iLCJicmFuZCI6bnVsbCwiZXhwIjoxNzQ5MTA2OTQyLCJhdmF0YXJVcmwiOiJodHRwczpcL1wvY2RuLWF1dGgtYXZhdGFycy5za3llbmcucnVcL3NreWNvbnZlcnRcL3Vuc2FmZVwvMjAweDIwMFwvZmlsdGVyczpzaGFycGVuKDAuOCwwLjAxLHRydWUpOnNhdHVyYXRpb24oMS40KTpxdWFsaXR5KDc1KVwvaHR0cHM6XC9cL2Nkbi1hdXRoLWF2YXRhcnMuc2t5ZW5nLnJ1XC8xNDU5NjkzM1wvOThmNmJlYjUtZjA3Yi00MWViLThiYzItNDU3MTQwYTc0ODgzIiwiYmlydGhkYXkiOiIxOTcwLTEyLTMxIiwiYUlzU3Ryb25nIjp0cnVlLCJhVHlwZSI6IlVTRVJOQU1FX1BBU1NXT1JEIiwiYVRpbWUiOjE3NDg5MzQwMDMsInJvbGVzIjpbIlJPTEVfVEVBQ0hFUl9DQU5ESURBVEUiLCJST0xFX1RFQUNIRVJfQ0FORElEQVRFX0JBU0VfQUNDRVNTIiwiUk9MRV9UUk1fVVBMT0FEX0ZJTEUiLCJST0xFX1RUQ19VU0FHRSIsIlJPTEVfVklNQk9YX1RFQUNIRVJfVVNBR0UiLCJST0xFX1RFQUNIRVIiLCJST0xFX0NSTTJfVEVBQ0hFUl9BQ0NFU1MiLCJST0xFX1RFQUNIRVJTX0NBQklORVRfQkFTRV9BQ0NFU1MiLCJST0xFX01BVEhfVEVBQ0hFUiIsIlJPTEVfTUFUSF9DT05URU5UX1RIRU1FX1ZJRVciXX0.VoLaDtyorvN73kE62b3cRjiRE4T4ol8LQp9mkAw9HtCKdJgiiv4yQ9p9frQkcvs5xA27uzCWRxUqRbNVS9oqFpTLNoPq5hSA_B3CDNReuI-06NZkoaGNX3I__VjOdfxRJOsLCexh0fgjGgWsh40jdbrBRzoIZ3FfRgoA27fQY6uXWdfaAs_Aq59aCOybfQcXHg1fynUZsEZuuiod78WsGXOPm-db5gRROFNXSA6ZwGpsVeo_GD3zRoQkO9-FSHqxCs7CQu6JIGrqK325GUJebe8csbKrylcHNM9I5BLzv5FoU2YQ_aZLDQyWYN6BO6BL3hyjOcjSg3HdPVH1dCVlyAxaIR7YdGN4qEr-7n3HpjzTFVhf6WOj4rI34K3hMx3Gf_eze7OqFg6qFvzbuSxsjUwxFtq99-zQSLQD6G7HA4djzUM4mhHS5f2wqw-aBNqueBkFSbjHvPD3Yh3btiPzVyAzMF-xH80QDfJiib46uPoMhfnSKpgnxnOYOiflQjhRzSc81AZ8MNmlk_XzbxfJIuZy6YLBCYGQKzFxmBprOHEijP-q0zLaUnzpM3_uua43X7h1wY9UEpOZq3TLrhslW8qzVqfe8WB_HIqt9kWkbPJy9VnP0ur-99a9Uj5Aa30DP2PbDphafPg31IQsLSvvCjB-BFGdn8i5kKZgYkJUdaU; session_teachers_cabinet=gct1qgbd57a93pf0ruv21bu6m1; _ga_SR964WVJCV=GS2.1.s1749019947$o3$g1$t1749023536$j60$l0$h0\";\r",
+									"pm.request.headers.add({ key: \"Cookie\", value: token });\r",
+									"\r",
+									"var contentType = \"application/json\";\r",
+									"pm.request.headers.add({ key: \"Content-Type\", value: contentType });\r",
+									"\r",
+									"\r",
+									"const id = pm.globals.get(\"id\");\r",
+									"const startAt = pm.globals.get(\"startAt\");\r",
+									"var body = {\r",
+									"    \"id\": id,\r",
+									"    \"startAt\": startAt\r",
+									"};\r",
+									"pm.request.body.update({ mode: 'raw', raw: JSON.stringify(body), contentType: contentType });"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"var key = \"id\"\r",
+									"var value = pm.response.json().id \r",
+									"pm.collectionVariables.set(key, value)\r",
+									"\r",
+									"pm.test(\"Response status code is 200\", function () {\r",
+									"    pm.expect(pm.response.code).to.equal(200);\r",
+									"});\r",
+									"\r",
+									"\r",
+									""
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api-teachers.skyeng.ru/v2/schedule/removePersonal",
+							"protocol": "https",
+							"host": [
+								"api-teachers",
+								"skyeng",
+								"ru"
+							],
+							"path": [
+								"v2",
+								"schedule",
+								"removePersonal"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Получение всех событий",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									"var token = \"global_id=YWVzLTEyOC1jYmM%3D.Egp4T8zwdEQ9qz19sZ1i9A%3D%3D.sHDWh2xlqHkDdYzleWNpZ3s3BI77cql6jiA6s34lhEY%3D; session_global=6e1h08cn1os3afsko1keq8f84n; _ym_uid=174893401165460905; _ym_d=1748934011; _ga=GA1.1.485864524.1748934014; _ym_isad=2; amplitude_id_ef9dd375ed875487462b31c2bbac3d1fskyeng.ru=eyJkZXZpY2VJZCI6ImYwMzEwNmQ2LTRlYWUtNGU2ZS05YTVjLTU4N2M0YzExMGFiYlIiLCJ1c2VySWQiOiIxNDU5NjkzMyIsIm9wdE91dCI6ZmFsc2UsInNlc3Npb25JZCI6MTc0OTAyMDU0MTkxNCwibGFzdEV2ZW50VGltZSI6MTc0OTAyMDU0MTkxNCwiZXZlbnRJZCI6MCwiaWRlbnRpZnlJZCI6MCwic2VxdWVuY2VOdW1iZXIiOjB9; token_global=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJ1c2VySWQiOjE0NTk2OTMzLCJpZGVudGl0eSI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsImlkZW50aXR5TG9naW4iOm51bGwsImlkZW50aXR5RW1haWwiOiJ0ZXN0LnRzdDMxN0Bza3llbmcucnUiLCJpZGVudGl0eVBob25lIjoiKzc5OTk1NTUzMzEwIiwibmFtZSI6Ilx1MDQxOFx1MDQzM1x1MDQzZVx1MDQ0MFx1MDQ0YyIsInN1cm5hbWUiOiJcdTA0MTJcdTA0MzhcdTA0NDBcdTA0NDdcdTA0MzhcdTA0M2EiLCJlbWFpbCI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsInVpTGFuZ3VhZ2UiOiJydSIsImxvY2FsZSI6InJ1Iiwic2VydmljZUxvY2FsZSI6bnVsbCwidWFzIjozMCwiand0VHlwZSI6MSwianRpIjoiMmFwNVBZZlA0aEo1OWV5a0tNMjY4V0NhZGJlS1d3ZW0iLCJicmFuZCI6bnVsbCwiZXhwIjoxNzQ5MTA2OTQyLCJhdmF0YXJVcmwiOiJodHRwczpcL1wvY2RuLWF1dGgtYXZhdGFycy5za3llbmcucnVcL3NreWNvbnZlcnRcL3Vuc2FmZVwvMjAweDIwMFwvZmlsdGVyczpzaGFycGVuKDAuOCwwLjAxLHRydWUpOnNhdHVyYXRpb24oMS40KTpxdWFsaXR5KDc1KVwvaHR0cHM6XC9cL2Nkbi1hdXRoLWF2YXRhcnMuc2t5ZW5nLnJ1XC8xNDU5NjkzM1wvOThmNmJlYjUtZjA3Yi00MWViLThiYzItNDU3MTQwYTc0ODgzIiwiYmlydGhkYXkiOiIxOTcwLTEyLTMxIiwiYUlzU3Ryb25nIjp0cnVlLCJhVHlwZSI6IlVTRVJOQU1FX1BBU1NXT1JEIiwiYVRpbWUiOjE3NDg5MzQwMDMsInJvbGVzIjpbIlJPTEVfVEVBQ0hFUl9DQU5ESURBVEUiLCJST0xFX1RFQUNIRVJfQ0FORElEQVRFX0JBU0VfQUNDRVNTIiwiUk9MRV9UUk1fVVBMT0FEX0ZJTEUiLCJST0xFX1RUQ19VU0FHRSIsIlJPTEVfVklNQk9YX1RFQUNIRVJfVVNBR0UiLCJST0xFX1RFQUNIRVIiLCJST0xFX0NSTTJfVEVBQ0hFUl9BQ0NFU1MiLCJST0xFX1RFQUNIRVJTX0NBQklORVRfQkFTRV9BQ0NFU1MiLCJST0xFX01BVEhfVEVBQ0hFUiIsIlJPTEVfTUFUSF9DT05URU5UX1RIRU1FX1ZJRVciXX0.VoLaDtyorvN73kE62b3cRjiRE4T4ol8LQp9mkAw9HtCKdJgiiv4yQ9p9frQkcvs5xA27uzCWRxUqRbNVS9oqFpTLNoPq5hSA_B3CDNReuI-06NZkoaGNX3I__VjOdfxRJOsLCexh0fgjGgWsh40jdbrBRzoIZ3FfRgoA27fQY6uXWdfaAs_Aq59aCOybfQcXHg1fynUZsEZuuiod78WsGXOPm-db5gRROFNXSA6ZwGpsVeo_GD3zRoQkO9-FSHqxCs7CQu6JIGrqK325GUJebe8csbKrylcHNM9I5BLzv5FoU2YQ_aZLDQyWYN6BO6BL3hyjOcjSg3HdPVH1dCVlyAxaIR7YdGN4qEr-7n3HpjzTFVhf6WOj4rI34K3hMx3Gf_eze7OqFg6qFvzbuSxsjUwxFtq99-zQSLQD6G7HA4djzUM4mhHS5f2wqw-aBNqueBkFSbjHvPD3Yh3btiPzVyAzMF-xH80QDfJiib46uPoMhfnSKpgnxnOYOiflQjhRzSc81AZ8MNmlk_XzbxfJIuZy6YLBCYGQKzFxmBprOHEijP-q0zLaUnzpM3_uua43X7h1wY9UEpOZq3TLrhslW8qzVqfe8WB_HIqt9kWkbPJy9VnP0ur-99a9Uj5Aa30DP2PbDphafPg31IQsLSvvCjB-BFGdn8i5kKZgYkJUdaU; session_teachers_cabinet=gct1qgbd57a93pf0ruv21bu6m1; _ga_SR964WVJCV=GS2.1.s1749019947$o3$g1$t1749022453$j60$l0$h0\";\r",
+									"pm.request.headers.add({ key: \"Cookie\", value: token });\r",
+									"\r",
+									"var contentType = \"application/json\";\r",
+									"pm.request.headers.add({ key: \"Content-Type\", value: contentType });\r",
+									"\r",
+									"var body = {\"from\":\"2025-06-02T00:00:00+03:00\",\"till\":\"2025-06-09T00:00:00+03:00\",\"onlyTypes\":[]};\r",
+									"pm.request.body.update({ mode: 'raw', raw: JSON.stringify(body), contentType: contentType });"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Response status code is 200\", function () {\r",
+									"    pm.expect(pm.response.code).to.equal(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api-teachers.skyeng.ru/v2/schedule/events",
+							"protocol": "https",
+							"host": [
+								"api-teachers",
+								"skyeng",
+								"ru"
+							],
+							"path": [
+								"v2",
+								"schedule",
+								"events"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Обновление личного события",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									"var token = \"global_id=YWVzLTEyOC1jYmM%3D.Egp4T8zwdEQ9qz19sZ1i9A%3D%3D.sHDWh2xlqHkDdYzleWNpZ3s3BI77cql6jiA6s34lhEY%3D; session_global=6e1h08cn1os3afsko1keq8f84n; _ym_uid=174893401165460905; _ym_d=1748934011; _ga=GA1.1.485864524.1748934014; _ym_isad=2; token_global=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJ1c2VySWQiOjE0NTk2OTMzLCJpZGVudGl0eSI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsImlkZW50aXR5TG9naW4iOm51bGwsImlkZW50aXR5RW1haWwiOiJ0ZXN0LnRzdDMxN0Bza3llbmcucnUiLCJpZGVudGl0eVBob25lIjoiKzc5OTk1NTUzMzEwIiwibmFtZSI6Ilx1MDQxOFx1MDQzM1x1MDQzZVx1MDQ0MFx1MDQ0YyIsInN1cm5hbWUiOiJcdTA0MTJcdTA0MzhcdTA0NDBcdTA0NDdcdTA0MzhcdTA0M2EiLCJlbWFpbCI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsInVpTGFuZ3VhZ2UiOiJydSIsImxvY2FsZSI6InJ1Iiwic2VydmljZUxvY2FsZSI6bnVsbCwidWFzIjozMCwiand0VHlwZSI6MSwianRpIjoiMmFwNVBZZlA0aEo1OWV5a0tNMjY4V0NhZGJlS1d3ZW0iLCJicmFuZCI6bnVsbCwiZXhwIjoxNzQ5MTA2OTQyLCJhdmF0YXJVcmwiOiJodHRwczpcL1wvY2RuLWF1dGgtYXZhdGFycy5za3llbmcucnVcL3NreWNvbnZlcnRcL3Vuc2FmZVwvMjAweDIwMFwvZmlsdGVyczpzaGFycGVuKDAuOCwwLjAxLHRydWUpOnNhdHVyYXRpb24oMS40KTpxdWFsaXR5KDc1KVwvaHR0cHM6XC9cL2Nkbi1hdXRoLWF2YXRhcnMuc2t5ZW5nLnJ1XC8xNDU5NjkzM1wvOThmNmJlYjUtZjA3Yi00MWViLThiYzItNDU3MTQwYTc0ODgzIiwiYmlydGhkYXkiOiIxOTcwLTEyLTMxIiwiYUlzU3Ryb25nIjp0cnVlLCJhVHlwZSI6IlVTRVJOQU1FX1BBU1NXT1JEIiwiYVRpbWUiOjE3NDg5MzQwMDMsInJvbGVzIjpbIlJPTEVfVEVBQ0hFUl9DQU5ESURBVEUiLCJST0xFX1RFQUNIRVJfQ0FORElEQVRFX0JBU0VfQUNDRVNTIiwiUk9MRV9UUk1fVVBMT0FEX0ZJTEUiLCJST0xFX1RUQ19VU0FHRSIsIlJPTEVfVklNQk9YX1RFQUNIRVJfVVNBR0UiLCJST0xFX1RFQUNIRVIiLCJST0xFX0NSTTJfVEVBQ0hFUl9BQ0NFU1MiLCJST0xFX1RFQUNIRVJTX0NBQklORVRfQkFTRV9BQ0NFU1MiLCJST0xFX01BVEhfVEVBQ0hFUiIsIlJPTEVfTUFUSF9DT05URU5UX1RIRU1FX1ZJRVciXX0.VoLaDtyorvN73kE62b3cRjiRE4T4ol8LQp9mkAw9HtCKdJgiiv4yQ9p9frQkcvs5xA27uzCWRxUqRbNVS9oqFpTLNoPq5hSA_B3CDNReuI-06NZkoaGNX3I__VjOdfxRJOsLCexh0fgjGgWsh40jdbrBRzoIZ3FfRgoA27fQY6uXWdfaAs_Aq59aCOybfQcXHg1fynUZsEZuuiod78WsGXOPm-db5gRROFNXSA6ZwGpsVeo_GD3zRoQkO9-FSHqxCs7CQu6JIGrqK325GUJebe8csbKrylcHNM9I5BLzv5FoU2YQ_aZLDQyWYN6BO6BL3hyjOcjSg3HdPVH1dCVlyAxaIR7YdGN4qEr-7n3HpjzTFVhf6WOj4rI34K3hMx3Gf_eze7OqFg6qFvzbuSxsjUwxFtq99-zQSLQD6G7HA4djzUM4mhHS5f2wqw-aBNqueBkFSbjHvPD3Yh3btiPzVyAzMF-xH80QDfJiib46uPoMhfnSKpgnxnOYOiflQjhRzSc81AZ8MNmlk_XzbxfJIuZy6YLBCYGQKzFxmBprOHEijP-q0zLaUnzpM3_uua43X7h1wY9UEpOZq3TLrhslW8qzVqfe8WB_HIqt9kWkbPJy9VnP0ur-99a9Uj5Aa30DP2PbDphafPg31IQsLSvvCjB-BFGdn8i5kKZgYkJUdaU; session_teachers_cabinet=gct1qgbd57a93pf0ruv21bu6m1; _ym_visorc=b; amplitude_id_ef9dd375ed875487462b31c2bbac3d1fskyeng.ru=eyJkZXZpY2VJZCI6ImYwMzEwNmQ2LTRlYWUtNGU2ZS05YTVjLTU4N2M0YzExMGFiYlIiLCJ1c2VySWQiOiIxNDU5NjkzMyIsIm9wdE91dCI6ZmFsc2UsInNlc3Npb25JZCI6MTc0OTAyNjkxMDUzNywibGFzdEV2ZW50VGltZSI6MTc0OTAyNjkxMDUzNywiZXZlbnRJZCI6MCwiaWRlbnRpZnlJZCI6MCwic2VxdWVuY2VOdW1iZXIiOjB9; _ga_SR964WVJCV=GS2.1.s1749019947$o3$g1$t1749026910$j58$l0$h0\";\r",
+									"pm.request.headers.add({ key: \"Cookie\", value: token });\r",
+									"\r",
+									"var contentType = \"application/json\";\r",
+									"pm.request.headers.add({ key: \"Content-Type\", value: contentType });\r",
+									"\r",
+									"const id = pm.globals.get(\"id\");\r",
+									"const startAt = pm.globals.get(\"startAt\");\r",
+									"var body = {\r",
+									"    \"backgroundColor\":\"#FFF7C7\",\r",
+									"    \"color\":\"#FAC641\",\r",
+									"    \"description\":\"по английскому\",\r",
+									"    \"endAt\":\"2025-06-05T10:35:00+03:00\",\r",
+									"    \"id\":id,\r",
+									"    \"oldStartAt\":startAt,\r",
+									"    \"startAt\":\"2025-06-05T09:35:00+03:00\",\r",
+									"    \"title\":\"тестовый урок\",\r",
+									"};\r",
+									"pm.request.body.update({ mode: 'raw', raw: JSON.stringify(body), contentType: contentType });"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"let responseJson = pm.response.json();\r",
+									"let responseId = responseJson.data.payload.id; \r",
+									"pm.globals.set(\"id\", responseId);\r",
+									"\r",
+									"let responseStartAt = responseJson.data.startAt; \r",
+									"pm.globals.set(\"startAt\", responseStartAt); \r",
+									"\r",
+									"var key = \"id\"\r",
+									"var value = pm.response.json().id \r",
+									"pm.collectionVariables.set(key, value)\r",
+									"\r",
+									"pm.test(\"Response status code is 200\", function () {\r",
+									"    pm.expect(pm.response.code).to.equal(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api-teachers.skyeng.ru/v2/schedule/updatePersonal",
+							"protocol": "https",
+							"host": [
+								"api-teachers",
+								"skyeng",
+								"ru"
+							],
+							"path": [
+								"v2",
+								"schedule",
+								"updatePersonal"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Создание личного события по подготовке к олимпиаде",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									"var token = \"global_token=YWVzLTEyOC1jYmM%3D.Egp4T8zwdEQ9qz19sZ1i9A%3D%3D.sHDWh2xlqHkDdYzleWNpZ3s3BI77cql6jiA6s34lhEY%3D; session_global=6e1h08cn1os3afsko1keq8f84n; _ym_uid=174893401165460905; _ym_d=1748934011; _ga=GA1.1.485864524.1748934014; _ym_isad=2; amplitude_id_ef9dd375ed875487462b31c2bbac3d1fskyeng.ru=eyJkZXZpY2VJZCI6ImYwMzEwNmQ2LTRlYWUtNGU2ZS05YTVjLTU4N2M0YzExMGFiYlIiLCJ1c2VySWQiOiIxNDU5NjkzMyIsIm9wdE91dCI6ZmFsc2UsInNlc3Npb25JZCI6MTc0OTAyMDU0MTkxNCwibGFzdEV2ZW50VGltZSI6MTc0OTAyMDU0MTkxNCwiZXZlbnRJZCI6MCwiaWRlbnRpZnlJZCI6MCwic2VxdWVuY2VOdW1iZXIiOjB9; token_global=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJ1c2VySWQiOjE0NTk2OTMzLCJpZGVudGl0eSI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsImlkZW50aXR5TG9naW4iOm51bGwsImlkZW50aXR5RW1haWwiOiJ0ZXN0LnRzdDMxN0Bza3llbmcucnUiLCJpZGVudGl0eVBob25lIjoiKzc5OTk1NTUzMzEwIiwibmFtZSI6Ilx1MDQxOFx1MDQzM1x1MDQzZVx1MDQ0MFx1MDQ0YyIsInN1cm5hbWUiOiJcdTA0MTJcdTA0MzhcdTA0NDBcdTA0NDdcdTA0MzhcdTA0M2EiLCJlbWFpbCI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsInVpTGFuZ3VhZ2UiOiJydSIsImxvY2FsZSI6InJ1Iiwic2VydmljZUxvY2FsZSI6bnVsbCwidWFzIjozMCwiand0VHlwZSI6MSwianRpIjoiMmFwNVBZZlA0aEo1OWV5a0tNMjY4V0NhZGJlS1d3ZW0iLCJicmFuZCI6bnVsbCwiZXhwIjoxNzQ5MTA2OTQyLCJhdmF0YXJVcmwiOiJodHRwczpcL1wvY2RuLWF1dGgtYXZhdGFycy5za3llbmcucnVcL3NreWNvbnZlcnRcL3Vuc2FmZVwvMjAweDIwMFwvZmlsdGVyczpzaGFycGVuKDAuOCwwLjAxLHRydWUpOnNhdHVyYXRpb24oMS40KTpxdWFsaXR5KDc1KVwvaHR0cHM6XC9cL2Nkbi1hdXRoLWF2YXRhcnMuc2t5ZW5nLnJ1XC8xNDU5NjkzM1wvOThmNmJlYjUtZjA3Yi00MWViLThiYzItNDU3MTQwYTc0ODgzIiwiYmlydGhkYXkiOiIxOTcwLTEyLTMxIiwiYUlzU3Ryb25nIjp0cnVlLCJhVHlwZSI6IlVTRVJOQU1FX1BBU1NXT1JEIiwiYVRpbWUiOjE3NDg5MzQwMDMsInJvbGVzIjpbIlJPTEVfVEVBQ0hFUl9DQU5ESURBVEUiLCJST0xFX1RFQUNIRVJfQ0FORElEQVRFX0JBU0VfQUNDRVNTIiwiUk9MRV9UUk1fVVBMT0FEX0ZJTEUiLCJST0xFX1RUQ19VU0FHRSIsIlJPTEVfVklNQk9YX1RFQUNIRVJfVVNBR0UiLCJST0xFX1RFQUNIRVIiLCJST0xFX0NSTTJfVEVBQ0hFUl9BQ0NFU1MiLCJST0xFX1RFQUNIRVJTX0NBQklORVRfQkFTRV9BQ0NFU1MiLCJST0xFX01BVEhfVEVBQ0hFUiIsIlJPTEVfTUFUSF9DT05URU5UX1RIRU1FX1ZJRVciXX0.VoLaDtyorvN73kE62b3cRjiRE4T4ol8LQp9mkAw9HtCKdJgiiv4yQ9p9frQkcvs5xA27uzCWRxUqRbNVS9oqFpTLNoPq5hSA_B3CDNReuI-06NZkoaGNX3I__VjOdfxRJOsLCexh0fgjGgWsh40jdbrBRzoIZ3FfRgoA27fQY6uXWdfaAs_Aq59aCOybfQcXHg1fynUZsEZuuiod78WsGXOPm-db5gRROFNXSA6ZwGpsVeo_GD3zRoQkO9-FSHqxCs7CQu6JIGrqK325GUJebe8csbKrylcHNM9I5BLzv5FoU2YQ_aZLDQyWYN6BO6BL3hyjOcjSg3HdPVH1dCVlyAxaIR7YdGN4qEr-7n3HpjzTFVhf6WOj4rI34K3hMx3Gf_eze7OqFg6qFvzbuSxsjUwxFtq99-zQSLQD6G7HA4djzUM4mhHS5f2wqw-aBNqueBkFSbjHvPD3Yh3btiPzVyAzMF-xH80QDfJiib46uPoMhfnSKpgnxnOYOiflQjhRzSc81AZ8MNmlk_XzbxfJIuZy6YLBCYGQKzFxmBprOHEijP-q0zLaUnzpM3_uua43X7h1wY9UEpOZq3TLrhslW8qzVqfe8WB_HIqt9kWkbPJy9VnP0ur-99a9Uj5Aa30DP2PbDphafPg31IQsLSvvCjB-BFGdn8i5kKZgYkJUdaU; session_teachers_cabinet=gct1qgbd57a93pf0ruv21bu6m1; _ga_SR964WVJCV=GS2.1.s1749019947$o3$g1$t1749022453$j60$l0$h0\";\r",
+									"pm.request.headers.add({ key: \"Cookie\", value: token });\r",
+									"\r",
+									"var contentType = \"application/json\";\r",
+									"pm.request.headers.add({ key: \"Content-Type\", value: contentType });\r",
+									"\r",
+									"var body = {\r",
+									"    \"backgroundColor\":\"#EBFDF2\",\r",
+									"    \"color\":\"#43B658\",\r",
+									"    \"description\":\"\",\r",
+									"    \"title\":\"Подготовка к олимпиаде с Аней\",\r",
+									"    \"startAt\":\"2025-06-05T01:10:00+03:00\",\r",
+									"    \"endAt\":\"2025-06-05T02:10:00+03:00\"\r",
+									"}\r",
+									"pm.request.body.update({ mode: 'raw', raw: JSON.stringify(body), contentType: contentType });"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"let responseJson = pm.response.json();\r",
+									"let responseSelfId = responseJson.data.payload.id; \r",
+									"pm.globals.set(\"selfId\", responseSelfId);\r",
+									"\r",
+									"let responseSelfStartAt = responseJson.data.startAt; \r",
+									"pm.globals.set(\"selfStartAt\", responseSelfStartAt); \r",
+									"\r",
+									"var key = \"id\"\r",
+									"var value = pm.response.json().data.payload.id \r",
+									"pm.collectionVariables.set(key, value)\r",
+									"\r",
+									"pm.test(\"Response status code is 200\", function () {\r",
+									"    pm.expect(pm.response.code).to.equal(200);\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"Response time is less than 200ms\", function () {\r",
+									"    pm.expect(pm.response.responseTime).to.be.below(200);\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"Response contains required fields in the data object\", function () {\r",
+									"    const responseData = pm.response.json();\r",
+									"    \r",
+									"    pm.expect(responseData).to.be.an('object');\r",
+									"    pm.expect(responseData.data).to.exist;\r",
+									"    \r",
+									"    const requiredFields = ['eventId', 'startAt', 'durationSeconds', 'type', 'payload'];\r",
+									"    requiredFields.forEach(field => {\r",
+									"        pm.expect(responseData.data).to.have.property(field);\r",
+									"    });\r",
+									"    \r",
+									"    pm.expect(responseData.data.payload).to.exist;\r",
+									"    const payloadFields = ['id', 'createdAt', 'updatedAt', 'participants', 'stk', 'status', 'parentId', 'eventRegularId', 'deletedAt', 'payload'];\r",
+									"    payloadFields.forEach(field => {\r",
+									"        pm.expect(responseData.data.payload).to.have.property(field);\r",
+									"    });\r",
+									"    \r",
+									"    pm.expect(responseData.data.payload.participants).to.be.an('array');\r",
+									"    pm.expect(responseData.data.payload.participants).to.have.lengthOf.at.least(1);\r",
+									"    const participantFields = ['isPresenceConfirmed', 'wasPresent', 'role', 'educationServiceId', 'isPresenceMandatory', 'class', 'id'];\r",
+									"    responseData.data.payload.participants.forEach(participant => {\r",
+									"        participantFields.forEach(field => {\r",
+									"            pm.expect(participant).to.have.property(field);\r",
+									"        });\r",
+									"    });\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"Validate the structure of the participants array\", function () {\r",
+									"    const responseData = pm.response.json();\r",
+									"    \r",
+									"    pm.expect(responseData).to.be.an('object');\r",
+									"    pm.expect(responseData.data).to.have.property('payload').that.is.an('object');\r",
+									"    pm.expect(responseData.data.payload).to.have.property('participants').that.is.an('array');\r",
+									"\r",
+									"    responseData.data.payload.participants.forEach(function(participant) {\r",
+									"        pm.expect(participant).to.be.an('object');\r",
+									"        pm.expect(participant).to.have.all.keys('isPresenceConfirmed', 'wasPresent', 'role', 'educationServiceId', 'isPresenceMandatory', 'class', 'id');\r",
+									"        pm.expect(participant.isPresenceMandatory).to.be.a('boolean');\r",
+									"        pm.expect(participant.role).to.be.a('string');\r",
+									"        pm.expect(participant.class).to.be.a('string').that.is.not.empty;\r",
+									"        pm.expect(participant.id).to.be.a('number');\r",
+									"    });\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"StartAt is in a valid date-time format\", function () {\r",
+									"    const responseData = pm.response.json();\r",
+									"    \r",
+									"    pm.expect(responseData).to.be.an('object');\r",
+									"    pm.expect(responseData.data).to.exist;\r",
+									"    \r",
+									"    const startAt = responseData.data.startAt;\r",
+									"    pm.expect(startAt).to.match(/^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}.\\d{3}Z$/, \"StartAt should be in ISO 8601 format\");\r",
+									"});\r",
+									""
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api-teachers.skyeng.ru/v2/schedule/createPersonal",
+							"protocol": "https",
+							"host": [
+								"api-teachers",
+								"skyeng",
+								"ru"
+							],
+							"path": [
+								"v2",
+								"schedule",
+								"createPersonal"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Обновление личного события по подготовке к олимпиаде",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									"var token = \"global_id=YWVzLTEyOC1jYmM%3D.Egp4T8zwdEQ9qz19sZ1i9A%3D%3D.sHDWh2xlqHkDdYzleWNpZ3s3BI77cql6jiA6s34lhEY%3D; session_global=6e1h08cn1os3afsko1keq8f84n; _ym_uid=174893401165460905; _ym_d=1748934011; _ga=GA1.1.485864524.1748934014; _ym_isad=2; token_global=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJ1c2VySWQiOjE0NTk2OTMzLCJpZGVudGl0eSI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsImlkZW50aXR5TG9naW4iOm51bGwsImlkZW50aXR5RW1haWwiOiJ0ZXN0LnRzdDMxN0Bza3llbmcucnUiLCJpZGVudGl0eVBob25lIjoiKzc5OTk1NTUzMzEwIiwibmFtZSI6Ilx1MDQxOFx1MDQzM1x1MDQzZVx1MDQ0MFx1MDQ0YyIsInN1cm5hbWUiOiJcdTA0MTJcdTA0MzhcdTA0NDBcdTA0NDdcdTA0MzhcdTA0M2EiLCJlbWFpbCI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsInVpTGFuZ3VhZ2UiOiJydSIsImxvY2FsZSI6InJ1Iiwic2VydmljZUxvY2FsZSI6bnVsbCwidWFzIjozMCwiand0VHlwZSI6MSwianRpIjoiMmFwNVBZZlA0aEo1OWV5a0tNMjY4V0NhZGJlS1d3ZW0iLCJicmFuZCI6bnVsbCwiZXhwIjoxNzQ5MTA2OTQyLCJhdmF0YXJVcmwiOiJodHRwczpcL1wvY2RuLWF1dGgtYXZhdGFycy5za3llbmcucnVcL3NreWNvbnZlcnRcL3Vuc2FmZVwvMjAweDIwMFwvZmlsdGVyczpzaGFycGVuKDAuOCwwLjAxLHRydWUpOnNhdHVyYXRpb24oMS40KTpxdWFsaXR5KDc1KVwvaHR0cHM6XC9cL2Nkbi1hdXRoLWF2YXRhcnMuc2t5ZW5nLnJ1XC8xNDU5NjkzM1wvOThmNmJlYjUtZjA3Yi00MWViLThiYzItNDU3MTQwYTc0ODgzIiwiYmlydGhkYXkiOiIxOTcwLTEyLTMxIiwiYUlzU3Ryb25nIjp0cnVlLCJhVHlwZSI6IlVTRVJOQU1FX1BBU1NXT1JEIiwiYVRpbWUiOjE3NDg5MzQwMDMsInJvbGVzIjpbIlJPTEVfVEVBQ0hFUl9DQU5ESURBVEUiLCJST0xFX1RFQUNIRVJfQ0FORElEQVRFX0JBU0VfQUNDRVNTIiwiUk9MRV9UUk1fVVBMT0FEX0ZJTEUiLCJST0xFX1RUQ19VU0FHRSIsIlJPTEVfVklNQk9YX1RFQUNIRVJfVVNBR0UiLCJST0xFX1RFQUNIRVIiLCJST0xFX0NSTTJfVEVBQ0hFUl9BQ0NFU1MiLCJST0xFX1RFQUNIRVJTX0NBQklORVRfQkFTRV9BQ0NFU1MiLCJST0xFX01BVEhfVEVBQ0hFUiIsIlJPTEVfTUFUSF9DT05URU5UX1RIRU1FX1ZJRVciXX0.VoLaDtyorvN73kE62b3cRjiRE4T4ol8LQp9mkAw9HtCKdJgiiv4yQ9p9frQkcvs5xA27uzCWRxUqRbNVS9oqFpTLNoPq5hSA_B3CDNReuI-06NZkoaGNX3I__VjOdfxRJOsLCexh0fgjGgWsh40jdbrBRzoIZ3FfRgoA27fQY6uXWdfaAs_Aq59aCOybfQcXHg1fynUZsEZuuiod78WsGXOPm-db5gRROFNXSA6ZwGpsVeo_GD3zRoQkO9-FSHqxCs7CQu6JIGrqK325GUJebe8csbKrylcHNM9I5BLzv5FoU2YQ_aZLDQyWYN6BO6BL3hyjOcjSg3HdPVH1dCVlyAxaIR7YdGN4qEr-7n3HpjzTFVhf6WOj4rI34K3hMx3Gf_eze7OqFg6qFvzbuSxsjUwxFtq99-zQSLQD6G7HA4djzUM4mhHS5f2wqw-aBNqueBkFSbjHvPD3Yh3btiPzVyAzMF-xH80QDfJiib46uPoMhfnSKpgnxnOYOiflQjhRzSc81AZ8MNmlk_XzbxfJIuZy6YLBCYGQKzFxmBprOHEijP-q0zLaUnzpM3_uua43X7h1wY9UEpOZq3TLrhslW8qzVqfe8WB_HIqt9kWkbPJy9VnP0ur-99a9Uj5Aa30DP2PbDphafPg31IQsLSvvCjB-BFGdn8i5kKZgYkJUdaU; session_teachers_cabinet=gct1qgbd57a93pf0ruv21bu6m1; _ym_visorc=b; amplitude_id_ef9dd375ed875487462b31c2bbac3d1fskyeng.ru=eyJkZXZpY2VJZCI6ImYwMzEwNmQ2LTRlYWUtNGU2ZS05YTVjLTU4N2M0YzExMGFiYlIiLCJ1c2VySWQiOiIxNDU5NjkzMyIsIm9wdE91dCI6ZmFsc2UsInNlc3Npb25JZCI6MTc0OTAyNjkxMDUzNywibGFzdEV2ZW50VGltZSI6MTc0OTAyNjkxMDUzNywiZXZlbnRJZCI6MCwiaWRlbnRpZnlJZCI6MCwic2VxdWVuY2VOdW1iZXIiOjB9; _ga_SR964WVJCV=GS2.1.s1749019947$o3$g1$t1749026910$j58$l0$h0\";\r",
+									"pm.request.headers.add({ key: \"Cookie\", value: token });\r",
+									"\r",
+									"var contentType = \"application/json\";\r",
+									"pm.request.headers.add({ key: \"Content-Type\", value: contentType });\r",
+									"\r",
+									"const id = pm.globals.get(\"selfId\");\r",
+									"const startAt = pm.globals.get(\"selfStartAt\");\r",
+									"var body = { \r",
+									"    \"backgroundColor\":\"#EBFDF2\",\r",
+									"    \"color\":\"#43B658\",\r",
+									"    \"description\": \".\",\r",
+									"    \"endAt\": \"2025-06-05T02:10:00+03:00\",\r",
+									"    \"id\": id,\r",
+									"    \"oldStartAt\": \"2025-06-04T22:10:00+00:00\",\r",
+									"    \"startAt\": startAt,\r",
+									"    \"title\": \"Подготовка к олимпиаде с Аней.\"\r",
+									"};\r",
+									"pm.request.body.update({ mode: 'raw', raw: JSON.stringify(body), contentType: contentType });"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"let responseJson = pm.response.json();\r",
+									"let responseSelfId = responseJson.data.payload.id; \r",
+									"pm.globals.set(\"selfId\", responseSelfId);\r",
+									"\r",
+									"let responseSelfStartAt = responseJson.data.startAt; \r",
+									"pm.globals.set(\"selfStartAt\", responseSelfStartAt); \r",
+									"\r",
+									"var key = \"id\"\r",
+									"var value = pm.response.json().id \r",
+									"pm.collectionVariables.set(key, value)\r",
+									"\r",
+									"pm.test(\"Response status code is 200\", function () {\r",
+									"    pm.expect(pm.response.code).to.equal(200);\r",
+									"});\r",
+									"\r",
+									"\r",
+									""
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api-teachers.skyeng.ru/v2/schedule/updatePersonal",
+							"protocol": "https",
+							"host": [
+								"api-teachers",
+								"skyeng",
+								"ru"
+							],
+							"path": [
+								"v2",
+								"schedule",
+								"updatePersonal"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Удаление личного события по подготовке к олимпиаде",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									"var token = \"global_id=YWVzLTEyOC1jYmM%3D.Egp4T8zwdEQ9qz19sZ1i9A%3D%3D.sHDWh2xlqHkDdYzleWNpZ3s3BI77cql6jiA6s34lhEY%3D; session_global=6e1h08cn1os3afsko1keq8f84n; _ym_uid=174893401165460905; _ym_d=1748934011; _ga=GA1.1.485864524.1748934014; _ym_isad=2; amplitude_id_ef9dd375ed875487462b31c2bbac3d1fskyeng.ru=eyJkZXZpY2VJZCI6ImYwMzEwNmQ2LTRlYWUtNGU2ZS05YTVjLTU4N2M0YzExMGFiYlIiLCJ1c2VySWQiOiIxNDU5NjkzMyIsIm9wdE91dCI6ZmFsc2UsInNlc3Npb25JZCI6MTc0OTAyMDU0MTkxNCwibGFzdEV2ZW50VGltZSI6MTc0OTAyMDU0MTkxNCwiZXZlbnRJZCI6MCwiaWRlbnRpZnlJZCI6MCwic2VxdWVuY2VOdW1iZXIiOjB9; token_global=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJ1c2VySWQiOjE0NTk2OTMzLCJpZGVudGl0eSI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsImlkZW50aXR5TG9naW4iOm51bGwsImlkZW50aXR5RW1haWwiOiJ0ZXN0LnRzdDMxN0Bza3llbmcucnUiLCJpZGVudGl0eVBob25lIjoiKzc5OTk1NTUzMzEwIiwibmFtZSI6Ilx1MDQxOFx1MDQzM1x1MDQzZVx1MDQ0MFx1MDQ0YyIsInN1cm5hbWUiOiJcdTA0MTJcdTA0MzhcdTA0NDBcdTA0NDdcdTA0MzhcdTA0M2EiLCJlbWFpbCI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsInVpTGFuZ3VhZ2UiOiJydSIsImxvY2FsZSI6InJ1Iiwic2VydmljZUxvY2FsZSI6bnVsbCwidWFzIjozMCwiand0VHlwZSI6MSwianRpIjoiMmFwNVBZZlA0aEo1OWV5a0tNMjY4V0NhZGJlS1d3ZW0iLCJicmFuZCI6bnVsbCwiZXhwIjoxNzQ5MTA2OTQyLCJhdmF0YXJVcmwiOiJodHRwczpcL1wvY2RuLWF1dGgtYXZhdGFycy5za3llbmcucnVcL3NreWNvbnZlcnRcL3Vuc2FmZVwvMjAweDIwMFwvZmlsdGVyczpzaGFycGVuKDAuOCwwLjAxLHRydWUpOnNhdHVyYXRpb24oMS40KTpxdWFsaXR5KDc1KVwvaHR0cHM6XC9cL2Nkbi1hdXRoLWF2YXRhcnMuc2t5ZW5nLnJ1XC8xNDU5NjkzM1wvOThmNmJlYjUtZjA3Yi00MWViLThiYzItNDU3MTQwYTc0ODgzIiwiYmlydGhkYXkiOiIxOTcwLTEyLTMxIiwiYUlzU3Ryb25nIjp0cnVlLCJhVHlwZSI6IlVTRVJOQU1FX1BBU1NXT1JEIiwiYVRpbWUiOjE3NDg5MzQwMDMsInJvbGVzIjpbIlJPTEVfVEVBQ0hFUl9DQU5ESURBVEUiLCJST0xFX1RFQUNIRVJfQ0FORElEQVRFX0JBU0VfQUNDRVNTIiwiUk9MRV9UUk1fVVBMT0FEX0ZJTEUiLCJST0xFX1RUQ19VU0FHRSIsIlJPTEVfVklNQk9YX1RFQUNIRVJfVVNBR0UiLCJST0xFX1RFQUNIRVIiLCJST0xFX0NSTTJfVEVBQ0hFUl9BQ0NFU1MiLCJST0xFX1RFQUNIRVJTX0NBQklORVRfQkFTRV9BQ0NFU1MiLCJST0xFX01BVEhfVEVBQ0hFUiIsIlJPTEVfTUFUSF9DT05URU5UX1RIRU1FX1ZJRVciXX0.VoLaDtyorvN73kE62b3cRjiRE4T4ol8LQp9mkAw9HtCKdJgiiv4yQ9p9frQkcvs5xA27uzCWRxUqRbNVS9oqFpTLNoPq5hSA_B3CDNReuI-06NZkoaGNX3I__VjOdfxRJOsLCexh0fgjGgWsh40jdbrBRzoIZ3FfRgoA27fQY6uXWdfaAs_Aq59aCOybfQcXHg1fynUZsEZuuiod78WsGXOPm-db5gRROFNXSA6ZwGpsVeo_GD3zRoQkO9-FSHqxCs7CQu6JIGrqK325GUJebe8csbKrylcHNM9I5BLzv5FoU2YQ_aZLDQyWYN6BO6BL3hyjOcjSg3HdPVH1dCVlyAxaIR7YdGN4qEr-7n3HpjzTFVhf6WOj4rI34K3hMx3Gf_eze7OqFg6qFvzbuSxsjUwxFtq99-zQSLQD6G7HA4djzUM4mhHS5f2wqw-aBNqueBkFSbjHvPD3Yh3btiPzVyAzMF-xH80QDfJiib46uPoMhfnSKpgnxnOYOiflQjhRzSc81AZ8MNmlk_XzbxfJIuZy6YLBCYGQKzFxmBprOHEijP-q0zLaUnzpM3_uua43X7h1wY9UEpOZq3TLrhslW8qzVqfe8WB_HIqt9kWkbPJy9VnP0ur-99a9Uj5Aa30DP2PbDphafPg31IQsLSvvCjB-BFGdn8i5kKZgYkJUdaU; session_teachers_cabinet=gct1qgbd57a93pf0ruv21bu6m1; _ga_SR964WVJCV=GS2.1.s1749019947$o3$g1$t1749023536$j60$l0$h0\";\r",
+									"pm.request.headers.add({ key: \"Cookie\", value: token });\r",
+									"\r",
+									"var contentType = \"application/json\";\r",
+									"pm.request.headers.add({ key: \"Content-Type\", value: contentType });\r",
+									"\r",
+									"const id = pm.globals.get(\"selfId\");\r",
+									"const startAt = pm.globals.get(\"selfStartAt\");\r",
+									"var body = {\r",
+									"    \"id\":id,\r",
+									"    \"startAt\": startAt\r",
+									"}\r",
+									"pm.request.body.update({ mode: 'raw', raw: JSON.stringify(body), contentType: contentType });"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"var key = \"id\"\r",
+									"var value = pm.response.json().id \r",
+									"pm.collectionVariables.set(key, value)\r",
+									"\r",
+									"pm.test(\"Response status code is 200\", function () {\r",
+									"    pm.expect(pm.response.code).to.equal(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api-teachers.skyeng.ru/v2/schedule/removePersonal",
+							"protocol": "https",
+							"host": [
+								"api-teachers",
+								"skyeng",
+								"ru"
+							],
+							"path": [
+								"v2",
+								"schedule",
+								"removePersonal"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Создание личного события для обеда",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									"var token = \"global_token=YWVzLTEyOC1jYmM%3D.Egp4T8zwdEQ9qz19sZ1i9A%3D%3D.sHDWh2xlqHkDdYzleWNpZ3s3BI77cql6jiA6s34lhEY%3D; session_global=6e1h08cn1os3afsko1keq8f84n; _ym_uid=174893401165460905; _ym_d=1748934011; _ga=GA1.1.485864524.1748934014; _ym_isad=2; amplitude_id_ef9dd375ed875487462b31c2bbac3d1fskyeng.ru=eyJkZXZpY2VJZCI6ImYwMzEwNmQ2LTRlYWUtNGU2ZS05YTVjLTU4N2M0YzExMGFiYlIiLCJ1c2VySWQiOiIxNDU5NjkzMyIsIm9wdE91dCI6ZmFsc2UsInNlc3Npb25JZCI6MTc0OTAyMDU0MTkxNCwibGFzdEV2ZW50VGltZSI6MTc0OTAyMDU0MTkxNCwiZXZlbnRJZCI6MCwiaWRlbnRpZnlJZCI6MCwic2VxdWVuY2VOdW1iZXIiOjB9; token_global=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJ1c2VySWQiOjE0NTk2OTMzLCJpZGVudGl0eSI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsImlkZW50aXR5TG9naW4iOm51bGwsImlkZW50aXR5RW1haWwiOiJ0ZXN0LnRzdDMxN0Bza3llbmcucnUiLCJpZGVudGl0eVBob25lIjoiKzc5OTk1NTUzMzEwIiwibmFtZSI6Ilx1MDQxOFx1MDQzM1x1MDQzZVx1MDQ0MFx1MDQ0YyIsInN1cm5hbWUiOiJcdTA0MTJcdTA0MzhcdTA0NDBcdTA0NDdcdTA0MzhcdTA0M2EiLCJlbWFpbCI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsInVpTGFuZ3VhZ2UiOiJydSIsImxvY2FsZSI6InJ1Iiwic2VydmljZUxvY2FsZSI6bnVsbCwidWFzIjozMCwiand0VHlwZSI6MSwianRpIjoiMmFwNVBZZlA0aEo1OWV5a0tNMjY4V0NhZGJlS1d3ZW0iLCJicmFuZCI6bnVsbCwiZXhwIjoxNzQ5MTA2OTQyLCJhdmF0YXJVcmwiOiJodHRwczpcL1wvY2RuLWF1dGgtYXZhdGFycy5za3llbmcucnVcL3NreWNvbnZlcnRcL3Vuc2FmZVwvMjAweDIwMFwvZmlsdGVyczpzaGFycGVuKDAuOCwwLjAxLHRydWUpOnNhdHVyYXRpb24oMS40KTpxdWFsaXR5KDc1KVwvaHR0cHM6XC9cL2Nkbi1hdXRoLWF2YXRhcnMuc2t5ZW5nLnJ1XC8xNDU5NjkzM1wvOThmNmJlYjUtZjA3Yi00MWViLThiYzItNDU3MTQwYTc0ODgzIiwiYmlydGhkYXkiOiIxOTcwLTEyLTMxIiwiYUlzU3Ryb25nIjp0cnVlLCJhVHlwZSI6IlVTRVJOQU1FX1BBU1NXT1JEIiwiYVRpbWUiOjE3NDg5MzQwMDMsInJvbGVzIjpbIlJPTEVfVEVBQ0hFUl9DQU5ESURBVEUiLCJST0xFX1RFQUNIRVJfQ0FORElEQVRFX0JBU0VfQUNDRVNTIiwiUk9MRV9UUk1fVVBMT0FEX0ZJTEUiLCJST0xFX1RUQ19VU0FHRSIsIlJPTEVfVklNQk9YX1RFQUNIRVJfVVNBR0UiLCJST0xFX1RFQUNIRVIiLCJST0xFX0NSTTJfVEVBQ0hFUl9BQ0NFU1MiLCJST0xFX1RFQUNIRVJTX0NBQklORVRfQkFTRV9BQ0NFU1MiLCJST0xFX01BVEhfVEVBQ0hFUiIsIlJPTEVfTUFUSF9DT05URU5UX1RIRU1FX1ZJRVciXX0.VoLaDtyorvN73kE62b3cRjiRE4T4ol8LQp9mkAw9HtCKdJgiiv4yQ9p9frQkcvs5xA27uzCWRxUqRbNVS9oqFpTLNoPq5hSA_B3CDNReuI-06NZkoaGNX3I__VjOdfxRJOsLCexh0fgjGgWsh40jdbrBRzoIZ3FfRgoA27fQY6uXWdfaAs_Aq59aCOybfQcXHg1fynUZsEZuuiod78WsGXOPm-db5gRROFNXSA6ZwGpsVeo_GD3zRoQkO9-FSHqxCs7CQu6JIGrqK325GUJebe8csbKrylcHNM9I5BLzv5FoU2YQ_aZLDQyWYN6BO6BL3hyjOcjSg3HdPVH1dCVlyAxaIR7YdGN4qEr-7n3HpjzTFVhf6WOj4rI34K3hMx3Gf_eze7OqFg6qFvzbuSxsjUwxFtq99-zQSLQD6G7HA4djzUM4mhHS5f2wqw-aBNqueBkFSbjHvPD3Yh3btiPzVyAzMF-xH80QDfJiib46uPoMhfnSKpgnxnOYOiflQjhRzSc81AZ8MNmlk_XzbxfJIuZy6YLBCYGQKzFxmBprOHEijP-q0zLaUnzpM3_uua43X7h1wY9UEpOZq3TLrhslW8qzVqfe8WB_HIqt9kWkbPJy9VnP0ur-99a9Uj5Aa30DP2PbDphafPg31IQsLSvvCjB-BFGdn8i5kKZgYkJUdaU; session_teachers_cabinet=gct1qgbd57a93pf0ruv21bu6m1; _ga_SR964WVJCV=GS2.1.s1749019947$o3$g1$t1749022453$j60$l0$h0\";\r",
+									"pm.request.headers.add({ key: \"Cookie\", value: token });\r",
+									"\r",
+									"var contentType = \"application/json\";\r",
+									"pm.request.headers.add({ key: \"Content-Type\", value: contentType });\r",
+									"\r",
+									"var body = {\r",
+									"    \"backgroundColor\":\"#F9EBFF\",\r",
+									"    \"color\":\"#D478F1\",\r",
+									"    \"description\":\"обед\",\r",
+									"    \"title\":\"Обед\",\r",
+									"    \"startAt\":\"2025-06-06T04:00:00+03:00\",\r",
+									"    \"endAt\":\"2025-06-06T04:30:00+03:00\"\r",
+									"};\r",
+									"pm.request.body.update({ mode: 'raw', raw: JSON.stringify(body), contentType: contentType });"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"let responseJson = pm.response.json();\r",
+									"let responseIdLunch = responseJson.data.payload.id; \r",
+									"pm.globals.set(\"IdLunch\", responseIdLunch);\r",
+									"\r",
+									"let responseStartAtLunch = responseJson.data.startAt; \r",
+									"pm.globals.set(\"StartAtLunch\", responseStartAtLunch);\r",
+									"\r",
+									"pm.test(\"Response status code is 200\", function () {\r",
+									"    pm.expect(pm.response.code).to.equal(200);\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"Response time is less than 200ms\", function () {\r",
+									"    pm.expect(pm.response.responseTime).to.be.below(200);\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"Response contains required fields in the data object\", function () {\r",
+									"    const responseData = pm.response.json();\r",
+									"    \r",
+									"    pm.expect(responseData).to.be.an('object');\r",
+									"    pm.expect(responseData.data).to.exist;\r",
+									"    \r",
+									"    const requiredFields = ['eventId', 'startAt', 'durationSeconds', 'type', 'payload'];\r",
+									"    requiredFields.forEach(field => {\r",
+									"        pm.expect(responseData.data).to.have.property(field);\r",
+									"    });\r",
+									"    \r",
+									"    pm.expect(responseData.data.payload).to.exist;\r",
+									"    const payloadFields = ['id', 'createdAt', 'updatedAt', 'participants', 'stk', 'status', 'parentId', 'eventRegularId', 'deletedAt', 'payload'];\r",
+									"    payloadFields.forEach(field => {\r",
+									"        pm.expect(responseData.data.payload).to.have.property(field);\r",
+									"    });\r",
+									"    \r",
+									"    pm.expect(responseData.data.payload.participants).to.be.an('array');\r",
+									"    pm.expect(responseData.data.payload.participants).to.have.lengthOf.at.least(1);\r",
+									"    const participantFields = ['isPresenceConfirmed', 'wasPresent', 'role', 'educationServiceId', 'isPresenceMandatory', 'class', 'id'];\r",
+									"    responseData.data.payload.participants.forEach(participant => {\r",
+									"        participantFields.forEach(field => {\r",
+									"            pm.expect(participant).to.have.property(field);\r",
+									"        });\r",
+									"    });\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"Validate the structure of the participants array\", function () {\r",
+									"    const responseData = pm.response.json();\r",
+									"    \r",
+									"    pm.expect(responseData).to.be.an('object');\r",
+									"    pm.expect(responseData.data).to.have.property('payload').that.is.an('object');\r",
+									"    pm.expect(responseData.data.payload).to.have.property('participants').that.is.an('array');\r",
+									"\r",
+									"    responseData.data.payload.participants.forEach(function(participant) {\r",
+									"        pm.expect(participant).to.be.an('object');\r",
+									"        pm.expect(participant).to.have.all.keys('isPresenceConfirmed', 'wasPresent', 'role', 'educationServiceId', 'isPresenceMandatory', 'class', 'id');\r",
+									"        pm.expect(participant.isPresenceMandatory).to.be.a('boolean');\r",
+									"        pm.expect(participant.role).to.be.a('string');\r",
+									"        pm.expect(participant.class).to.be.a('string').that.is.not.empty;\r",
+									"        pm.expect(participant.id).to.be.a('number');\r",
+									"    });\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"StartAt is in a valid date-time format\", function () {\r",
+									"    const responseData = pm.response.json();\r",
+									"    \r",
+									"    pm.expect(responseData).to.be.an('object');\r",
+									"    pm.expect(responseData.data).to.exist;\r",
+									"    \r",
+									"    const startAt = responseData.data.startAt;\r",
+									"    pm.expect(startAt).to.match(/^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}.\\d{3}Z$/, \"StartAt should be in ISO 8601 format\");\r",
+									"});\r",
+									"\r",
+									""
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api-teachers.skyeng.ru/v2/schedule/createPersonal",
+							"protocol": "https",
+							"host": [
+								"api-teachers",
+								"skyeng",
+								"ru"
+							],
+							"path": [
+								"v2",
+								"schedule",
+								"createPersonal"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Обновление личного события для обеда",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									"var token = \"global_id=YWVzLTEyOC1jYmM%3D.Egp4T8zwdEQ9qz19sZ1i9A%3D%3D.sHDWh2xlqHkDdYzleWNpZ3s3BI77cql6jiA6s34lhEY%3D; session_global=6e1h08cn1os3afsko1keq8f84n; _ym_uid=174893401165460905; _ym_d=1748934011; _ga=GA1.1.485864524.1748934014; _ym_isad=2; token_global=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJ1c2VySWQiOjE0NTk2OTMzLCJpZGVudGl0eSI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsImlkZW50aXR5TG9naW4iOm51bGwsImlkZW50aXR5RW1haWwiOiJ0ZXN0LnRzdDMxN0Bza3llbmcucnUiLCJpZGVudGl0eVBob25lIjoiKzc5OTk1NTUzMzEwIiwibmFtZSI6Ilx1MDQxOFx1MDQzM1x1MDQzZVx1MDQ0MFx1MDQ0YyIsInN1cm5hbWUiOiJcdTA0MTJcdTA0MzhcdTA0NDBcdTA0NDdcdTA0MzhcdTA0M2EiLCJlbWFpbCI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsInVpTGFuZ3VhZ2UiOiJydSIsImxvY2FsZSI6InJ1Iiwic2VydmljZUxvY2FsZSI6bnVsbCwidWFzIjozMCwiand0VHlwZSI6MSwianRpIjoiMmFwNVBZZlA0aEo1OWV5a0tNMjY4V0NhZGJlS1d3ZW0iLCJicmFuZCI6bnVsbCwiZXhwIjoxNzQ5MTA2OTQyLCJhdmF0YXJVcmwiOiJodHRwczpcL1wvY2RuLWF1dGgtYXZhdGFycy5za3llbmcucnVcL3NreWNvbnZlcnRcL3Vuc2FmZVwvMjAweDIwMFwvZmlsdGVyczpzaGFycGVuKDAuOCwwLjAxLHRydWUpOnNhdHVyYXRpb24oMS40KTpxdWFsaXR5KDc1KVwvaHR0cHM6XC9cL2Nkbi1hdXRoLWF2YXRhcnMuc2t5ZW5nLnJ1XC8xNDU5NjkzM1wvOThmNmJlYjUtZjA3Yi00MWViLThiYzItNDU3MTQwYTc0ODgzIiwiYmlydGhkYXkiOiIxOTcwLTEyLTMxIiwiYUlzU3Ryb25nIjp0cnVlLCJhVHlwZSI6IlVTRVJOQU1FX1BBU1NXT1JEIiwiYVRpbWUiOjE3NDg5MzQwMDMsInJvbGVzIjpbIlJPTEVfVEVBQ0hFUl9DQU5ESURBVEUiLCJST0xFX1RFQUNIRVJfQ0FORElEQVRFX0JBU0VfQUNDRVNTIiwiUk9MRV9UUk1fVVBMT0FEX0ZJTEUiLCJST0xFX1RUQ19VU0FHRSIsIlJPTEVfVklNQk9YX1RFQUNIRVJfVVNBR0UiLCJST0xFX1RFQUNIRVIiLCJST0xFX0NSTTJfVEVBQ0hFUl9BQ0NFU1MiLCJST0xFX1RFQUNIRVJTX0NBQklORVRfQkFTRV9BQ0NFU1MiLCJST0xFX01BVEhfVEVBQ0hFUiIsIlJPTEVfTUFUSF9DT05URU5UX1RIRU1FX1ZJRVciXX0.VoLaDtyorvN73kE62b3cRjiRE4T4ol8LQp9mkAw9HtCKdJgiiv4yQ9p9frQkcvs5xA27uzCWRxUqRbNVS9oqFpTLNoPq5hSA_B3CDNReuI-06NZkoaGNX3I__VjOdfxRJOsLCexh0fgjGgWsh40jdbrBRzoIZ3FfRgoA27fQY6uXWdfaAs_Aq59aCOybfQcXHg1fynUZsEZuuiod78WsGXOPm-db5gRROFNXSA6ZwGpsVeo_GD3zRoQkO9-FSHqxCs7CQu6JIGrqK325GUJebe8csbKrylcHNM9I5BLzv5FoU2YQ_aZLDQyWYN6BO6BL3hyjOcjSg3HdPVH1dCVlyAxaIR7YdGN4qEr-7n3HpjzTFVhf6WOj4rI34K3hMx3Gf_eze7OqFg6qFvzbuSxsjUwxFtq99-zQSLQD6G7HA4djzUM4mhHS5f2wqw-aBNqueBkFSbjHvPD3Yh3btiPzVyAzMF-xH80QDfJiib46uPoMhfnSKpgnxnOYOiflQjhRzSc81AZ8MNmlk_XzbxfJIuZy6YLBCYGQKzFxmBprOHEijP-q0zLaUnzpM3_uua43X7h1wY9UEpOZq3TLrhslW8qzVqfe8WB_HIqt9kWkbPJy9VnP0ur-99a9Uj5Aa30DP2PbDphafPg31IQsLSvvCjB-BFGdn8i5kKZgYkJUdaU; session_teachers_cabinet=gct1qgbd57a93pf0ruv21bu6m1; _ym_visorc=b; amplitude_id_ef9dd375ed875487462b31c2bbac3d1fskyeng.ru=eyJkZXZpY2VJZCI6ImYwMzEwNmQ2LTRlYWUtNGU2ZS05YTVjLTU4N2M0YzExMGFiYlIiLCJ1c2VySWQiOiIxNDU5NjkzMyIsIm9wdE91dCI6ZmFsc2UsInNlc3Npb25JZCI6MTc0OTAyNjkxMDUzNywibGFzdEV2ZW50VGltZSI6MTc0OTAyNjkxMDUzNywiZXZlbnRJZCI6MCwiaWRlbnRpZnlJZCI6MCwic2VxdWVuY2VOdW1iZXIiOjB9; _ga_SR964WVJCV=GS2.1.s1749019947$o3$g1$t1749026910$j58$l0$h0\";\r",
+									"pm.request.headers.add({ key: \"Cookie\", value: token });\r",
+									"\r",
+									"var contentType = \"application/json\";\r",
+									"pm.request.headers.add({ key: \"Content-Type\", value: contentType });\r",
+									"\r",
+									"const id = pm.globals.get(\"IdLunch\");\r",
+									"const startAt = pm.globals.get(\"StartAtLunch\");\r",
+									"var body = {\r",
+									"    \"backgroundColor\":\"#FFF7C7\",\r",
+									"    \"color\":\"#FAC641\",\r",
+									"    \"description\":\"обед\",\r",
+									"    \"title\":\"Обед\",\r",
+									"    \"startAt\":startAt,\r",
+									"    \"endAt\":\"2025-06-06T05:30:00+03:00\",\r",
+									"    \"id\":id,\r",
+									"    \"oldStartAt\":\"2025-06-06T04:00:00+03:00\"\r",
+									"};\r",
+									"pm.request.body.update({ mode: 'raw', raw: JSON.stringify(body), contentType: contentType });"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"let responseJson = pm.response.json();\r",
+									"let responseIdLunch = responseJson.data.payload.id; \r",
+									"pm.globals.set(\"IdLunch\", responseIdLunch);\r",
+									"\r",
+									"let responseStartAtLunch = responseJson.data.startAt; \r",
+									"pm.globals.set(\"StartAtLunch\", responseStartAtLunch);\r",
+									"\r",
+									"var key = \"id\"\r",
+									"var value = pm.response.json().id \r",
+									"pm.collectionVariables.set(key, value)\r",
+									"\r",
+									"pm.test(\"Response status code is 200\", function () {\r",
+									"    pm.expect(pm.response.code).to.equal(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api-teachers.skyeng.ru/v2/schedule/updatePersonal",
+							"protocol": "https",
+							"host": [
+								"api-teachers",
+								"skyeng",
+								"ru"
+							],
+							"path": [
+								"v2",
+								"schedule",
+								"updatePersonal"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Удаление личного события для обеда",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									"var token = \"global_id=YWVzLTEyOC1jYmM%3D.Egp4T8zwdEQ9qz19sZ1i9A%3D%3D.sHDWh2xlqHkDdYzleWNpZ3s3BI77cql6jiA6s34lhEY%3D; session_global=6e1h08cn1os3afsko1keq8f84n; _ym_uid=174893401165460905; _ym_d=1748934011; _ga=GA1.1.485864524.1748934014; _ym_isad=2; amplitude_id_ef9dd375ed875487462b31c2bbac3d1fskyeng.ru=eyJkZXZpY2VJZCI6ImYwMzEwNmQ2LTRlYWUtNGU2ZS05YTVjLTU4N2M0YzExMGFiYlIiLCJ1c2VySWQiOiIxNDU5NjkzMyIsIm9wdE91dCI6ZmFsc2UsInNlc3Npb25JZCI6MTc0OTAyMDU0MTkxNCwibGFzdEV2ZW50VGltZSI6MTc0OTAyMDU0MTkxNCwiZXZlbnRJZCI6MCwiaWRlbnRpZnlJZCI6MCwic2VxdWVuY2VOdW1iZXIiOjB9; token_global=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJ1c2VySWQiOjE0NTk2OTMzLCJpZGVudGl0eSI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsImlkZW50aXR5TG9naW4iOm51bGwsImlkZW50aXR5RW1haWwiOiJ0ZXN0LnRzdDMxN0Bza3llbmcucnUiLCJpZGVudGl0eVBob25lIjoiKzc5OTk1NTUzMzEwIiwibmFtZSI6Ilx1MDQxOFx1MDQzM1x1MDQzZVx1MDQ0MFx1MDQ0YyIsInN1cm5hbWUiOiJcdTA0MTJcdTA0MzhcdTA0NDBcdTA0NDdcdTA0MzhcdTA0M2EiLCJlbWFpbCI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsInVpTGFuZ3VhZ2UiOiJydSIsImxvY2FsZSI6InJ1Iiwic2VydmljZUxvY2FsZSI6bnVsbCwidWFzIjozMCwiand0VHlwZSI6MSwianRpIjoiMmFwNVBZZlA0aEo1OWV5a0tNMjY4V0NhZGJlS1d3ZW0iLCJicmFuZCI6bnVsbCwiZXhwIjoxNzQ5MTA2OTQyLCJhdmF0YXJVcmwiOiJodHRwczpcL1wvY2RuLWF1dGgtYXZhdGFycy5za3llbmcucnVcL3NreWNvbnZlcnRcL3Vuc2FmZVwvMjAweDIwMFwvZmlsdGVyczpzaGFycGVuKDAuOCwwLjAxLHRydWUpOnNhdHVyYXRpb24oMS40KTpxdWFsaXR5KDc1KVwvaHR0cHM6XC9cL2Nkbi1hdXRoLWF2YXRhcnMuc2t5ZW5nLnJ1XC8xNDU5NjkzM1wvOThmNmJlYjUtZjA3Yi00MWViLThiYzItNDU3MTQwYTc0ODgzIiwiYmlydGhkYXkiOiIxOTcwLTEyLTMxIiwiYUlzU3Ryb25nIjp0cnVlLCJhVHlwZSI6IlVTRVJOQU1FX1BBU1NXT1JEIiwiYVRpbWUiOjE3NDg5MzQwMDMsInJvbGVzIjpbIlJPTEVfVEVBQ0hFUl9DQU5ESURBVEUiLCJST0xFX1RFQUNIRVJfQ0FORElEQVRFX0JBU0VfQUNDRVNTIiwiUk9MRV9UUk1fVVBMT0FEX0ZJTEUiLCJST0xFX1RUQ19VU0FHRSIsIlJPTEVfVklNQk9YX1RFQUNIRVJfVVNBR0UiLCJST0xFX1RFQUNIRVIiLCJST0xFX0NSTTJfVEVBQ0hFUl9BQ0NFU1MiLCJST0xFX1RFQUNIRVJTX0NBQklORVRfQkFTRV9BQ0NFU1MiLCJST0xFX01BVEhfVEVBQ0hFUiIsIlJPTEVfTUFUSF9DT05URU5UX1RIRU1FX1ZJRVciXX0.VoLaDtyorvN73kE62b3cRjiRE4T4ol8LQp9mkAw9HtCKdJgiiv4yQ9p9frQkcvs5xA27uzCWRxUqRbNVS9oqFpTLNoPq5hSA_B3CDNReuI-06NZkoaGNX3I__VjOdfxRJOsLCexh0fgjGgWsh40jdbrBRzoIZ3FfRgoA27fQY6uXWdfaAs_Aq59aCOybfQcXHg1fynUZsEZuuiod78WsGXOPm-db5gRROFNXSA6ZwGpsVeo_GD3zRoQkO9-FSHqxCs7CQu6JIGrqK325GUJebe8csbKrylcHNM9I5BLzv5FoU2YQ_aZLDQyWYN6BO6BL3hyjOcjSg3HdPVH1dCVlyAxaIR7YdGN4qEr-7n3HpjzTFVhf6WOj4rI34K3hMx3Gf_eze7OqFg6qFvzbuSxsjUwxFtq99-zQSLQD6G7HA4djzUM4mhHS5f2wqw-aBNqueBkFSbjHvPD3Yh3btiPzVyAzMF-xH80QDfJiib46uPoMhfnSKpgnxnOYOiflQjhRzSc81AZ8MNmlk_XzbxfJIuZy6YLBCYGQKzFxmBprOHEijP-q0zLaUnzpM3_uua43X7h1wY9UEpOZq3TLrhslW8qzVqfe8WB_HIqt9kWkbPJy9VnP0ur-99a9Uj5Aa30DP2PbDphafPg31IQsLSvvCjB-BFGdn8i5kKZgYkJUdaU; session_teachers_cabinet=gct1qgbd57a93pf0ruv21bu6m1; _ga_SR964WVJCV=GS2.1.s1749019947$o3$g1$t1749023536$j60$l0$h0\";\r",
+									"pm.request.headers.add({ key: \"Cookie\", value: token });\r",
+									"\r",
+									"var contentType = \"application/json\";\r",
+									"pm.request.headers.add({ key: \"Content-Type\", value: contentType });\r",
+									"\r",
+									"const id = pm.globals.get(\"IdLunch\");\r",
+									"const startAt = pm.globals.get(\"StartAtLunch\");\r",
+									"var body = {\r",
+									"    \"id\":id,\r",
+									"    \"startAt\": startAt\r",
+									"};\r",
+									"pm.request.body.update({ mode: 'raw', raw: JSON.stringify(body), contentType: contentType });"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"var key = \"id\"\r",
+									"var value = pm.response.json().id \r",
+									"pm.collectionVariables.set(key, value)\r",
+									"\r",
+									"pm.test(\"Response status code is 200\", function () {\r",
+									"    pm.expect(pm.response.code).to.equal(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api-teachers.skyeng.ru/v2/schedule/removePersonal",
+							"protocol": "https",
+							"host": [
+								"api-teachers",
+								"skyeng",
+								"ru"
+							],
+							"path": [
+								"v2",
+								"schedule",
+								"removePersonal"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Негативные тесты",
+			"item": [
+				{
+					"name": "Создание личного события без названия",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									"var token = \"global_token=YWVzLTEyOC1jYmM%3D.Egp4T8zwdEQ9qz19sZ1i9A%3D%3D.sHDWh2xlqHkDdYzleWNpZ3s3BI77cql6jiA6s34lhEY%3D; session_global=6e1h08cn1os3afsko1keq8f84n; _ym_uid=174893401165460905; _ym_d=1748934011; _ga=GA1.1.485864524.1748934014; _ym_isad=2; amplitude_id_ef9dd375ed875487462b31c2bbac3d1fskyeng.ru=eyJkZXZpY2VJZCI6ImYwMzEwNmQ2LTRlYWUtNGU2ZS05YTVjLTU4N2M0YzExMGFiYlIiLCJ1c2VySWQiOiIxNDU5NjkzMyIsIm9wdE91dCI6ZmFsc2UsInNlc3Npb25JZCI6MTc0OTAyMDU0MTkxNCwibGFzdEV2ZW50VGltZSI6MTc0OTAyMDU0MTkxNCwiZXZlbnRJZCI6MCwiaWRlbnRpZnlJZCI6MCwic2VxdWVuY2VOdW1iZXIiOjB9; token_global=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJ1c2VySWQiOjE0NTk2OTMzLCJpZGVudGl0eSI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsImlkZW50aXR5TG9naW4iOm51bGwsImlkZW50aXR5RW1haWwiOiJ0ZXN0LnRzdDMxN0Bza3llbmcucnUiLCJpZGVudGl0eVBob25lIjoiKzc5OTk1NTUzMzEwIiwibmFtZSI6Ilx1MDQxOFx1MDQzM1x1MDQzZVx1MDQ0MFx1MDQ0YyIsInN1cm5hbWUiOiJcdTA0MTJcdTA0MzhcdTA0NDBcdTA0NDdcdTA0MzhcdTA0M2EiLCJlbWFpbCI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsInVpTGFuZ3VhZ2UiOiJydSIsImxvY2FsZSI6InJ1Iiwic2VydmljZUxvY2FsZSI6bnVsbCwidWFzIjozMCwiand0VHlwZSI6MSwianRpIjoiMmFwNVBZZlA0aEo1OWV5a0tNMjY4V0NhZGJlS1d3ZW0iLCJicmFuZCI6bnVsbCwiZXhwIjoxNzQ5MTA2OTQyLCJhdmF0YXJVcmwiOiJodHRwczpcL1wvY2RuLWF1dGgtYXZhdGFycy5za3llbmcucnVcL3NreWNvbnZlcnRcL3Vuc2FmZVwvMjAweDIwMFwvZmlsdGVyczpzaGFycGVuKDAuOCwwLjAxLHRydWUpOnNhdHVyYXRpb24oMS40KTpxdWFsaXR5KDc1KVwvaHR0cHM6XC9cL2Nkbi1hdXRoLWF2YXRhcnMuc2t5ZW5nLnJ1XC8xNDU5NjkzM1wvOThmNmJlYjUtZjA3Yi00MWViLThiYzItNDU3MTQwYTc0ODgzIiwiYmlydGhkYXkiOiIxOTcwLTEyLTMxIiwiYUlzU3Ryb25nIjp0cnVlLCJhVHlwZSI6IlVTRVJOQU1FX1BBU1NXT1JEIiwiYVRpbWUiOjE3NDg5MzQwMDMsInJvbGVzIjpbIlJPTEVfVEVBQ0hFUl9DQU5ESURBVEUiLCJST0xFX1RFQUNIRVJfQ0FORElEQVRFX0JBU0VfQUNDRVNTIiwiUk9MRV9UUk1fVVBMT0FEX0ZJTEUiLCJST0xFX1RUQ19VU0FHRSIsIlJPTEVfVklNQk9YX1RFQUNIRVJfVVNBR0UiLCJST0xFX1RFQUNIRVIiLCJST0xFX0NSTTJfVEVBQ0hFUl9BQ0NFU1MiLCJST0xFX1RFQUNIRVJTX0NBQklORVRfQkFTRV9BQ0NFU1MiLCJST0xFX01BVEhfVEVBQ0hFUiIsIlJPTEVfTUFUSF9DT05URU5UX1RIRU1FX1ZJRVciXX0.VoLaDtyorvN73kE62b3cRjiRE4T4ol8LQp9mkAw9HtCKdJgiiv4yQ9p9frQkcvs5xA27uzCWRxUqRbNVS9oqFpTLNoPq5hSA_B3CDNReuI-06NZkoaGNX3I__VjOdfxRJOsLCexh0fgjGgWsh40jdbrBRzoIZ3FfRgoA27fQY6uXWdfaAs_Aq59aCOybfQcXHg1fynUZsEZuuiod78WsGXOPm-db5gRROFNXSA6ZwGpsVeo_GD3zRoQkO9-FSHqxCs7CQu6JIGrqK325GUJebe8csbKrylcHNM9I5BLzv5FoU2YQ_aZLDQyWYN6BO6BL3hyjOcjSg3HdPVH1dCVlyAxaIR7YdGN4qEr-7n3HpjzTFVhf6WOj4rI34K3hMx3Gf_eze7OqFg6qFvzbuSxsjUwxFtq99-zQSLQD6G7HA4djzUM4mhHS5f2wqw-aBNqueBkFSbjHvPD3Yh3btiPzVyAzMF-xH80QDfJiib46uPoMhfnSKpgnxnOYOiflQjhRzSc81AZ8MNmlk_XzbxfJIuZy6YLBCYGQKzFxmBprOHEijP-q0zLaUnzpM3_uua43X7h1wY9UEpOZq3TLrhslW8qzVqfe8WB_HIqt9kWkbPJy9VnP0ur-99a9Uj5Aa30DP2PbDphafPg31IQsLSvvCjB-BFGdn8i5kKZgYkJUdaU; session_teachers_cabinet=gct1qgbd57a93pf0ruv21bu6m1; _ga_SR964WVJCV=GS2.1.s1749019947$o3$g1$t1749022453$j60$l0$h0\";\r",
+									"pm.request.headers.add({ key: \"Cookie\", value: token });\r",
+									"\r",
+									"var contentType = \"application/json\";\r",
+									"pm.request.headers.add({ key: \"Content-Type\", value: contentType });\r",
+									"\r",
+									"var body = {\r",
+									"    \"backgroundColor\":\"#FFF7C7\",\r",
+									"    \"color\":\"#FAC641\",\r",
+									"    \"description\":\"\",\r",
+									"    \"title\":\" \",\r",
+									"    \"startAt\":\"2025-06-06T16:20:00+03:00\",\r",
+									"    \"endAt\":\"2025-06-06T23:40:00+03:00\"\r",
+									"};\r",
+									"pm.request.body.update({ mode: 'raw', raw: JSON.stringify(body), contentType: contentType });"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"let responseJson = pm.response.json();\r",
+									"let responseId = responseJson.data.payload.id; \r",
+									"pm.globals.set(\"wrongId\", responseId);\r",
+									"\r",
+									"let responseStartAt = responseJson.data.startAt; \r",
+									"pm.globals.set(\"wrongStartAt\", responseStartAt); \r",
+									"\r",
+									"pm.test(\"Response status code is 200\", function () {\r",
+									"    pm.expect(pm.response.code).to.equal(200);\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"Response time is less than 200ms\", function () {\r",
+									"    pm.expect(pm.response.responseTime).to.be.below(200);\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"Response contains required fields in the data object\", function () {\r",
+									"    const responseData = pm.response.json();\r",
+									"    \r",
+									"    pm.expect(responseData).to.be.an('object');\r",
+									"    pm.expect(responseData.data).to.exist;\r",
+									"    \r",
+									"    const requiredFields = ['eventId', 'startAt', 'durationSeconds', 'type', 'payload'];\r",
+									"    requiredFields.forEach(field => {\r",
+									"        pm.expect(responseData.data).to.have.property(field);\r",
+									"    });\r",
+									"    \r",
+									"    pm.expect(responseData.data.payload).to.exist;\r",
+									"    const payloadFields = ['id', 'createdAt', 'updatedAt', 'participants', 'stk', 'status', 'parentId', 'eventRegularId', 'deletedAt', 'payload'];\r",
+									"    payloadFields.forEach(field => {\r",
+									"        pm.expect(responseData.data.payload).to.have.property(field);\r",
+									"    });\r",
+									"    \r",
+									"    pm.expect(responseData.data.payload.participants).to.be.an('array');\r",
+									"    pm.expect(responseData.data.payload.participants).to.have.lengthOf.at.least(1);\r",
+									"    const participantFields = ['isPresenceConfirmed', 'wasPresent', 'role', 'educationServiceId', 'isPresenceMandatory', 'class', 'id'];\r",
+									"    responseData.data.payload.participants.forEach(participant => {\r",
+									"        participantFields.forEach(field => {\r",
+									"            pm.expect(participant).to.have.property(field);\r",
+									"        });\r",
+									"    });\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"Validate the structure of the participants array\", function () {\r",
+									"    const responseData = pm.response.json();\r",
+									"    \r",
+									"    pm.expect(responseData).to.be.an('object');\r",
+									"    pm.expect(responseData.data).to.have.property('payload').that.is.an('object');\r",
+									"    pm.expect(responseData.data.payload).to.have.property('participants').that.is.an('array');\r",
+									"\r",
+									"    responseData.data.payload.participants.forEach(function(participant) {\r",
+									"        pm.expect(participant).to.be.an('object');\r",
+									"        pm.expect(participant).to.have.all.keys('isPresenceConfirmed', 'wasPresent', 'role', 'educationServiceId', 'isPresenceMandatory', 'class', 'id');\r",
+									"        pm.expect(participant.isPresenceMandatory).to.be.a('boolean');\r",
+									"        pm.expect(participant.role).to.be.a('string');\r",
+									"        pm.expect(participant.class).to.be.a('string').that.is.not.empty;\r",
+									"        pm.expect(participant.id).to.be.a('number');\r",
+									"    });\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"StartAt is in a valid date-time format\", function () {\r",
+									"    const responseData = pm.response.json();\r",
+									"    \r",
+									"    pm.expect(responseData).to.be.an('object');\r",
+									"    pm.expect(responseData.data).to.exist;\r",
+									"    \r",
+									"    const startAt = responseData.data.startAt;\r",
+									"    pm.expect(startAt).to.match(/^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}.\\d{3}Z$/, \"StartAt should be in ISO 8601 format\");\r",
+									"});\r",
+									"\r",
+									""
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api-teachers.skyeng.ru/v2/schedule/createPersonal",
+							"protocol": "https",
+							"host": [
+								"api-teachers",
+								"skyeng",
+								"ru"
+							],
+							"path": [
+								"v2",
+								"schedule",
+								"createPersonal"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Обновление личного события для обеда без указания конца события",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									"var token = \"global_id=YWVzLTEyOC1jYmM%3D.Egp4T8zwdEQ9qz19sZ1i9A%3D%3D.sHDWh2xlqHkDdYzleWNpZ3s3BI77cql6jiA6s34lhEY%3D; session_global=6e1h08cn1os3afsko1keq8f84n; _ym_uid=174893401165460905; _ym_d=1748934011; _ga=GA1.1.485864524.1748934014; _ym_isad=2; token_global=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJ1c2VySWQiOjE0NTk2OTMzLCJpZGVudGl0eSI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsImlkZW50aXR5TG9naW4iOm51bGwsImlkZW50aXR5RW1haWwiOiJ0ZXN0LnRzdDMxN0Bza3llbmcucnUiLCJpZGVudGl0eVBob25lIjoiKzc5OTk1NTUzMzEwIiwibmFtZSI6Ilx1MDQxOFx1MDQzM1x1MDQzZVx1MDQ0MFx1MDQ0YyIsInN1cm5hbWUiOiJcdTA0MTJcdTA0MzhcdTA0NDBcdTA0NDdcdTA0MzhcdTA0M2EiLCJlbWFpbCI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsInVpTGFuZ3VhZ2UiOiJydSIsImxvY2FsZSI6InJ1Iiwic2VydmljZUxvY2FsZSI6bnVsbCwidWFzIjozMCwiand0VHlwZSI6MSwianRpIjoiMmFwNVBZZlA0aEo1OWV5a0tNMjY4V0NhZGJlS1d3ZW0iLCJicmFuZCI6bnVsbCwiZXhwIjoxNzQ5MTA2OTQyLCJhdmF0YXJVcmwiOiJodHRwczpcL1wvY2RuLWF1dGgtYXZhdGFycy5za3llbmcucnVcL3NreWNvbnZlcnRcL3Vuc2FmZVwvMjAweDIwMFwvZmlsdGVyczpzaGFycGVuKDAuOCwwLjAxLHRydWUpOnNhdHVyYXRpb24oMS40KTpxdWFsaXR5KDc1KVwvaHR0cHM6XC9cL2Nkbi1hdXRoLWF2YXRhcnMuc2t5ZW5nLnJ1XC8xNDU5NjkzM1wvOThmNmJlYjUtZjA3Yi00MWViLThiYzItNDU3MTQwYTc0ODgzIiwiYmlydGhkYXkiOiIxOTcwLTEyLTMxIiwiYUlzU3Ryb25nIjp0cnVlLCJhVHlwZSI6IlVTRVJOQU1FX1BBU1NXT1JEIiwiYVRpbWUiOjE3NDg5MzQwMDMsInJvbGVzIjpbIlJPTEVfVEVBQ0hFUl9DQU5ESURBVEUiLCJST0xFX1RFQUNIRVJfQ0FORElEQVRFX0JBU0VfQUNDRVNTIiwiUk9MRV9UUk1fVVBMT0FEX0ZJTEUiLCJST0xFX1RUQ19VU0FHRSIsIlJPTEVfVklNQk9YX1RFQUNIRVJfVVNBR0UiLCJST0xFX1RFQUNIRVIiLCJST0xFX0NSTTJfVEVBQ0hFUl9BQ0NFU1MiLCJST0xFX1RFQUNIRVJTX0NBQklORVRfQkFTRV9BQ0NFU1MiLCJST0xFX01BVEhfVEVBQ0hFUiIsIlJPTEVfTUFUSF9DT05URU5UX1RIRU1FX1ZJRVciXX0.VoLaDtyorvN73kE62b3cRjiRE4T4ol8LQp9mkAw9HtCKdJgiiv4yQ9p9frQkcvs5xA27uzCWRxUqRbNVS9oqFpTLNoPq5hSA_B3CDNReuI-06NZkoaGNX3I__VjOdfxRJOsLCexh0fgjGgWsh40jdbrBRzoIZ3FfRgoA27fQY6uXWdfaAs_Aq59aCOybfQcXHg1fynUZsEZuuiod78WsGXOPm-db5gRROFNXSA6ZwGpsVeo_GD3zRoQkO9-FSHqxCs7CQu6JIGrqK325GUJebe8csbKrylcHNM9I5BLzv5FoU2YQ_aZLDQyWYN6BO6BL3hyjOcjSg3HdPVH1dCVlyAxaIR7YdGN4qEr-7n3HpjzTFVhf6WOj4rI34K3hMx3Gf_eze7OqFg6qFvzbuSxsjUwxFtq99-zQSLQD6G7HA4djzUM4mhHS5f2wqw-aBNqueBkFSbjHvPD3Yh3btiPzVyAzMF-xH80QDfJiib46uPoMhfnSKpgnxnOYOiflQjhRzSc81AZ8MNmlk_XzbxfJIuZy6YLBCYGQKzFxmBprOHEijP-q0zLaUnzpM3_uua43X7h1wY9UEpOZq3TLrhslW8qzVqfe8WB_HIqt9kWkbPJy9VnP0ur-99a9Uj5Aa30DP2PbDphafPg31IQsLSvvCjB-BFGdn8i5kKZgYkJUdaU; session_teachers_cabinet=gct1qgbd57a93pf0ruv21bu6m1; _ym_visorc=b; amplitude_id_ef9dd375ed875487462b31c2bbac3d1fskyeng.ru=eyJkZXZpY2VJZCI6ImYwMzEwNmQ2LTRlYWUtNGU2ZS05YTVjLTU4N2M0YzExMGFiYlIiLCJ1c2VySWQiOiIxNDU5NjkzMyIsIm9wdE91dCI6ZmFsc2UsInNlc3Npb25JZCI6MTc0OTAyNjkxMDUzNywibGFzdEV2ZW50VGltZSI6MTc0OTAyNjkxMDUzNywiZXZlbnRJZCI6MCwiaWRlbnRpZnlJZCI6MCwic2VxdWVuY2VOdW1iZXIiOjB9; _ga_SR964WVJCV=GS2.1.s1749019947$o3$g1$t1749026910$j58$l0$h0\";\r",
+									"pm.request.headers.add({ key: \"Cookie\", value: token });\r",
+									"\r",
+									"var contentType = \"application/json\";\r",
+									"pm.request.headers.add({ key: \"Content-Type\", value: contentType });\r",
+									"\r",
+									"const id = pm.globals.get(\"wrongId\");\r",
+									"const startAt = pm.globals.get(\"wrongStartAt\");\r",
+									"var body = {\r",
+									"    \"backgroundColor\":\"#FFF7C7\",\r",
+									"    \"color\":\"#FAC641\",\r",
+									"    \"description\":\"обед\",\r",
+									"    \"title\":\"Обед\",\r",
+									"    \"startAt\":startAt,\r",
+									"    \"id\":id,\r",
+									"    \"oldStartAt\":\"2025-06-06T04:00:00+03:00\"\r",
+									"};\r",
+									"pm.request.body.update({ mode: 'raw', raw: JSON.stringify(body), contentType: contentType });"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"var key = \"id\"\r",
+									"var value = pm.response.json().id \r",
+									"pm.collectionVariables.set(key, value)\r",
+									"\r",
+									"pm.test(\"Response status code is 200\", function () {\r",
+									"    pm.expect(pm.response.code).to.equal(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api-teachers.skyeng.ru/v2/schedule/updatePersonal",
+							"protocol": "https",
+							"host": [
+								"api-teachers",
+								"skyeng",
+								"ru"
+							],
+							"path": [
+								"v2",
+								"schedule",
+								"updatePersonal"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Удаление личного события без указания Id",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									"var token = \"global_id=YWVzLTEyOC1jYmM%3D.Egp4T8zwdEQ9qz19sZ1i9A%3D%3D.sHDWh2xlqHkDdYzleWNpZ3s3BI77cql6jiA6s34lhEY%3D; session_global=6e1h08cn1os3afsko1keq8f84n; _ym_uid=174893401165460905; _ym_d=1748934011; _ga=GA1.1.485864524.1748934014; _ym_isad=2; amplitude_id_ef9dd375ed875487462b31c2bbac3d1fskyeng.ru=eyJkZXZpY2VJZCI6ImYwMzEwNmQ2LTRlYWUtNGU2ZS05YTVjLTU4N2M0YzExMGFiYlIiLCJ1c2VySWQiOiIxNDU5NjkzMyIsIm9wdE91dCI6ZmFsc2UsInNlc3Npb25JZCI6MTc0OTAyMDU0MTkxNCwibGFzdEV2ZW50VGltZSI6MTc0OTAyMDU0MTkxNCwiZXZlbnRJZCI6MCwiaWRlbnRpZnlJZCI6MCwic2VxdWVuY2VOdW1iZXIiOjB9; token_global=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJ1c2VySWQiOjE0NTk2OTMzLCJpZGVudGl0eSI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsImlkZW50aXR5TG9naW4iOm51bGwsImlkZW50aXR5RW1haWwiOiJ0ZXN0LnRzdDMxN0Bza3llbmcucnUiLCJpZGVudGl0eVBob25lIjoiKzc5OTk1NTUzMzEwIiwibmFtZSI6Ilx1MDQxOFx1MDQzM1x1MDQzZVx1MDQ0MFx1MDQ0YyIsInN1cm5hbWUiOiJcdTA0MTJcdTA0MzhcdTA0NDBcdTA0NDdcdTA0MzhcdTA0M2EiLCJlbWFpbCI6InRlc3QudHN0MzE3QHNreWVuZy5ydSIsInVpTGFuZ3VhZ2UiOiJydSIsImxvY2FsZSI6InJ1Iiwic2VydmljZUxvY2FsZSI6bnVsbCwidWFzIjozMCwiand0VHlwZSI6MSwianRpIjoiMmFwNVBZZlA0aEo1OWV5a0tNMjY4V0NhZGJlS1d3ZW0iLCJicmFuZCI6bnVsbCwiZXhwIjoxNzQ5MTA2OTQyLCJhdmF0YXJVcmwiOiJodHRwczpcL1wvY2RuLWF1dGgtYXZhdGFycy5za3llbmcucnVcL3NreWNvbnZlcnRcL3Vuc2FmZVwvMjAweDIwMFwvZmlsdGVyczpzaGFycGVuKDAuOCwwLjAxLHRydWUpOnNhdHVyYXRpb24oMS40KTpxdWFsaXR5KDc1KVwvaHR0cHM6XC9cL2Nkbi1hdXRoLWF2YXRhcnMuc2t5ZW5nLnJ1XC8xNDU5NjkzM1wvOThmNmJlYjUtZjA3Yi00MWViLThiYzItNDU3MTQwYTc0ODgzIiwiYmlydGhkYXkiOiIxOTcwLTEyLTMxIiwiYUlzU3Ryb25nIjp0cnVlLCJhVHlwZSI6IlVTRVJOQU1FX1BBU1NXT1JEIiwiYVRpbWUiOjE3NDg5MzQwMDMsInJvbGVzIjpbIlJPTEVfVEVBQ0hFUl9DQU5ESURBVEUiLCJST0xFX1RFQUNIRVJfQ0FORElEQVRFX0JBU0VfQUNDRVNTIiwiUk9MRV9UUk1fVVBMT0FEX0ZJTEUiLCJST0xFX1RUQ19VU0FHRSIsIlJPTEVfVklNQk9YX1RFQUNIRVJfVVNBR0UiLCJST0xFX1RFQUNIRVIiLCJST0xFX0NSTTJfVEVBQ0hFUl9BQ0NFU1MiLCJST0xFX1RFQUNIRVJTX0NBQklORVRfQkFTRV9BQ0NFU1MiLCJST0xFX01BVEhfVEVBQ0hFUiIsIlJPTEVfTUFUSF9DT05URU5UX1RIRU1FX1ZJRVciXX0.VoLaDtyorvN73kE62b3cRjiRE4T4ol8LQp9mkAw9HtCKdJgiiv4yQ9p9frQkcvs5xA27uzCWRxUqRbNVS9oqFpTLNoPq5hSA_B3CDNReuI-06NZkoaGNX3I__VjOdfxRJOsLCexh0fgjGgWsh40jdbrBRzoIZ3FfRgoA27fQY6uXWdfaAs_Aq59aCOybfQcXHg1fynUZsEZuuiod78WsGXOPm-db5gRROFNXSA6ZwGpsVeo_GD3zRoQkO9-FSHqxCs7CQu6JIGrqK325GUJebe8csbKrylcHNM9I5BLzv5FoU2YQ_aZLDQyWYN6BO6BL3hyjOcjSg3HdPVH1dCVlyAxaIR7YdGN4qEr-7n3HpjzTFVhf6WOj4rI34K3hMx3Gf_eze7OqFg6qFvzbuSxsjUwxFtq99-zQSLQD6G7HA4djzUM4mhHS5f2wqw-aBNqueBkFSbjHvPD3Yh3btiPzVyAzMF-xH80QDfJiib46uPoMhfnSKpgnxnOYOiflQjhRzSc81AZ8MNmlk_XzbxfJIuZy6YLBCYGQKzFxmBprOHEijP-q0zLaUnzpM3_uua43X7h1wY9UEpOZq3TLrhslW8qzVqfe8WB_HIqt9kWkbPJy9VnP0ur-99a9Uj5Aa30DP2PbDphafPg31IQsLSvvCjB-BFGdn8i5kKZgYkJUdaU; session_teachers_cabinet=gct1qgbd57a93pf0ruv21bu6m1; _ga_SR964WVJCV=GS2.1.s1749019947$o3$g1$t1749023536$j60$l0$h0\";\r",
+									"pm.request.headers.add({ key: \"Cookie\", value: token });\r",
+									"\r",
+									"var contentType = \"application/json\";\r",
+									"pm.request.headers.add({ key: \"Content-Type\", value: contentType });\r",
+									"\r",
+									"const startAt = pm.globals.get(\"wrongStartAt\");\r",
+									"var body = {\r",
+									"    \"startAt\": startAt\r",
+									"};\r",
+									"pm.request.body.update({ mode: 'raw', raw: JSON.stringify(body), contentType: contentType });"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"pm.test(\"Response status code is 200\", function () {\r",
+									"    pm.expect(pm.response.code).to.equal(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api-teachers.skyeng.ru/v2/schedule/removePersonal",
+							"protocol": "https",
+							"host": [
+								"api-teachers",
+								"skyeng",
+								"ru"
+							],
+							"path": [
+								"v2",
+								"schedule",
+								"removePersonal"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Создание личного события по подготовке к олимпиаде без указания токена",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									"\r",
+									"\r",
+									"var contentType = \"application/json\";\r",
+									"pm.request.headers.add({ key: \"Content-Type\", value: contentType });\r",
+									"\r",
+									"var body = {\r",
+									"    \"backgroundColor\":\"#EBFDF2\",\r",
+									"    \"color\":\"#43B658\",\r",
+									"    \"description\":\"\",\r",
+									"    \"title\":\"Подготовка к олимпиаде с Аней\",\r",
+									"    \"startAt\":\"2025-06-05T01:10:00+03:00\",\r",
+									"    \"endAt\":\"2025-06-05T02:10:00+03:00\"\r",
+									"};\r",
+									"pm.request.body.update({ mode: 'raw', raw: JSON.stringify(body), contentType: contentType });"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"let responseJson = pm.response.json();\r",
+									"let responseId = responseJson.data.payload.id; \r",
+									"pm.globals.set(\"wrongId\", responseId);\r",
+									"\r",
+									"let responseStartAt = responseJson.data.startAt; \r",
+									"pm.globals.set(\"wrongStartAt\", responseStartAt); \r",
+									"\r",
+									"pm.test(\"Response status code is 200\", function () {\r",
+									"    pm.expect(pm.response.code).to.equal(200);\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"Response time is less than 200ms\", function () {\r",
+									"    pm.expect(pm.response.responseTime).to.be.below(200);\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"Response contains required fields in the data object\", function () {\r",
+									"    const responseData = pm.response.json();\r",
+									"    \r",
+									"    pm.expect(responseData).to.be.an('object');\r",
+									"    pm.expect(responseData.data).to.exist;\r",
+									"    \r",
+									"    const requiredFields = ['eventId', 'startAt', 'durationSeconds', 'type', 'payload'];\r",
+									"    requiredFields.forEach(field => {\r",
+									"        pm.expect(responseData.data).to.have.property(field);\r",
+									"    });\r",
+									"    \r",
+									"    pm.expect(responseData.data.payload).to.exist;\r",
+									"    const payloadFields = ['id', 'createdAt', 'updatedAt', 'participants', 'stk', 'status', 'parentId', 'eventRegularId', 'deletedAt', 'payload'];\r",
+									"    payloadFields.forEach(field => {\r",
+									"        pm.expect(responseData.data.payload).to.have.property(field);\r",
+									"    });\r",
+									"    \r",
+									"    pm.expect(responseData.data.payload.participants).to.be.an('array');\r",
+									"    pm.expect(responseData.data.payload.participants).to.have.lengthOf.at.least(1);\r",
+									"    const participantFields = ['isPresenceConfirmed', 'wasPresent', 'role', 'educationServiceId', 'isPresenceMandatory', 'class', 'id'];\r",
+									"    responseData.data.payload.participants.forEach(participant => {\r",
+									"        participantFields.forEach(field => {\r",
+									"            pm.expect(participant).to.have.property(field);\r",
+									"        });\r",
+									"    });\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"Validate the structure of the participants array\", function () {\r",
+									"    const responseData = pm.response.json();\r",
+									"    \r",
+									"    pm.expect(responseData).to.be.an('object');\r",
+									"    pm.expect(responseData.data).to.have.property('payload').that.is.an('object');\r",
+									"    pm.expect(responseData.data.payload).to.have.property('participants').that.is.an('array');\r",
+									"\r",
+									"    responseData.data.payload.participants.forEach(function(participant) {\r",
+									"        pm.expect(participant).to.be.an('object');\r",
+									"        pm.expect(participant).to.have.all.keys('isPresenceConfirmed', 'wasPresent', 'role', 'educationServiceId', 'isPresenceMandatory', 'class', 'id');\r",
+									"        pm.expect(participant.isPresenceMandatory).to.be.a('boolean');\r",
+									"        pm.expect(participant.role).to.be.a('string');\r",
+									"        pm.expect(participant.class).to.be.a('string').that.is.not.empty;\r",
+									"        pm.expect(participant.id).to.be.a('number');\r",
+									"    });\r",
+									"});\r",
+									"\r",
+									"\r",
+									"pm.test(\"StartAt is in a valid date-time format\", function () {\r",
+									"    const responseData = pm.response.json();\r",
+									"    \r",
+									"    pm.expect(responseData).to.be.an('object');\r",
+									"    pm.expect(responseData.data).to.exist;\r",
+									"    \r",
+									"    const startAt = responseData.data.startAt;\r",
+									"    pm.expect(startAt).to.match(/^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}.\\d{3}Z$/, \"StartAt should be in ISO 8601 format\");\r",
+									"});\r",
+									"\r",
+									""
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api-teachers.skyeng.ru/v2/schedule/createPersonal",
+							"protocol": "https",
+							"host": [
+								"api-teachers",
+								"skyeng",
+								"ru"
+							],
+							"path": [
+								"v2",
+								"schedule",
+								"createPersonal"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Удаление личного события без указания токена",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									"\r",
+									"var contentType = \"application/json\";\r",
+									"pm.request.headers.add({ key: \"Content-Type\", value: contentType });\r",
+									"\r",
+									"\r",
+									"const id = pm.globals.get(\"wrongId\");\r",
+									"const startAt = pm.globals.get(\"wrongStartAt\");\r",
+									"var body = {\r",
+									"    \"id\":id,\r",
+									"    \"startAt\": startAt\r",
+									"};\r",
+									"pm.request.body.update({ mode: 'raw', raw: JSON.stringify(body), contentType: contentType });"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						},
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"var key = \"id\"\r",
+									"var value = pm.response.json().id \r",
+									"pm.collectionVariables.set(key, value)\r",
+									"\r",
+									"pm.test(\"Response status code is 200\", function () {\r",
+									"    pm.expect(pm.response.code).to.equal(200);\r",
+									"});"
+								],
+								"type": "text/javascript",
+								"packages": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://api-teachers.skyeng.ru/v2/schedule/removePersonal",
+							"protocol": "https",
+							"host": [
+								"api-teachers",
+								"skyeng",
+								"ru"
+							],
+							"path": [
+								"v2",
+								"schedule",
+								"removePersonal"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "id",
+			"value": ""
+		}
+	]
+}
