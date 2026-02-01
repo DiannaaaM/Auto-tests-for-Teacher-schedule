@@ -18,5 +18,3 @@
 
 Для генерации отчёта Allure используйте `allure serve` над каталогом `allure-results`.
 
-## Финальный ручной проект
-Ссылка: https://github.com/dianamurlaeva/DW_FinalManualTesting
