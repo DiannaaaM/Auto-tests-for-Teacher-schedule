@@ -1,0 +1,13 @@
+{
+  "registration": {
+    "first_name": "Ирина",
+    "last_name": "Белов",
+    "email": "irina.demoqa@example.com",
+    "gender": "Female",
+    "mobile": "9123456789"
+  },
+  "book_search": {
+    "query": "Git",
+    "expected_term": "Git"
+  }
+}
